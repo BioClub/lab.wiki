@@ -7,7 +7,7 @@ Lessons:
 Labs:
 Every Tuesday: 15:00? - 21:00 (Lecture from Waag: 18:00 - 20:00)
 
-Students
+
 First Header | Second Header
 ------------ | -------------
 Content from cell 1 | Content from cell 2
