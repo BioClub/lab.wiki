@@ -1,6 +1,6 @@
 Write Intro
 
-Lab Equipment
+[Lab Equipement](fsfs)
 Reagents
 Training
 Projects
