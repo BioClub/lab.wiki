@@ -1,4 +1,4 @@
-[MITx: 7.00x Introduction to Biology - The Secret of Life](https://courses.edx.org/courses/course-v1:MITx+7.00x_5+3T2016/info) 
+[MITx: 7.00x Introduction to Biology - The Secret of Life](https://courses.edx.org/courses/course-v1:MITx+7.00x_5+3T2016/info)<br />
 MIT undergrad course taught by the fabulous Eric Lander. Great introduction, highly recommended to everyone.
 
 
