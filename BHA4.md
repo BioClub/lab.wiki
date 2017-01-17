@@ -8,7 +8,6 @@ Labs:
 Every Tuesday: 15:00? - 21:00 (Lecture from Waag: 18:00 - 20:00)
 
 
-First Header | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+名前 | Name | GitHub Username | Documentation
+------------ | ------------- | ------------- | -------------
+ゲオアグ　トレメル | Georg Tremmel | trembl | 
