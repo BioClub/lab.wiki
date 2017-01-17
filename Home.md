@@ -1,8 +1,11 @@
 Write Intro
 
-[Lab Equipment](fsfs)
+[Lab Equipment](Lab Equipment)
+
 [Reagents](fsfs)
+
 [Training](fsfs)
+
 [Projects](fsfs)
 
 ### Links
