@@ -1,1 +1,1 @@
-# My nice and shiny BHA4 Documentation
+My nice and shiny BHA4 Documentation.
