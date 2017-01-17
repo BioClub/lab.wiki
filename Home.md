@@ -2,11 +2,10 @@ Write Intro
 
 [Lab Equipment](Lab Equipment)
 
-[Reagents](fsfs)
+[Reagents](Reagents)
 
-[Training](fsfs)
+[Training](Training)
 
-[Projects](fsfs)
 
 ### Links
 * BioClub Public
