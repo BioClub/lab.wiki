@@ -1,4 +1,4 @@
-Write Intro
+ToDo: Write Intro
 
 [Lab Equipment](Lab Equipment)
 
@@ -6,6 +6,7 @@ Write Intro
 
 [Training](Training)
 
+[Online Courses](Online Courses)
 
 ### Links
 * BioClub Public
