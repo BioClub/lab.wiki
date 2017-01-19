@@ -28,8 +28,8 @@ Electronics Shops in Yokohama:
 
 | English name | Japanese name | Where to buy |
 |--------------|---------------|------------- |
-| Petri Dish | シャレー | [Monotaro](http://www.monotaro.com/g/00260757/?t.q=%83V%83%83%81%5B%83%8C) |
-| Autoclave Bottle | シャレー | [Monotaro](http://www.monotaro.com/g/00260757/?t.q=%83V%83%83%81%5B%83%8C) |
+| Petri Dish | シャーレ | [Monotaro](http://www.monotaro.com/g/00260757/?t.q=%83V%83%83%81%5B%83%8C) |
+| Autoclave Bottle | シャーレ | [Monotaro](http://www.monotaro.com/g/00260757/?t.q=%83V%83%83%81%5B%83%8C) |
 
 ### Reagents / Chemical
 
