@@ -4,7 +4,7 @@ BioHack Academy 4
 
 
 Acrylic Sheets
-* 3m, White (x10) _Size? Max size for FabCafe Lasercutter._
+* 3mm, White (x10) _Size? Max size for FabCafe Lasercutter._
 
 M3 Bolts & Nuts
 * 10mm (x500)
