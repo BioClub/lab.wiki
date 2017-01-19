@@ -14,10 +14,10 @@ ToDo: Write Intro
 * [BioClub Website](http://bioclub.org)
 
 ### Current Projects
-* BioHack Academy 4
+* [BioHack Academy 4](http://biohackacademy.github.io/bha4/)
 
 
 ### Past Projects
 
 #### 2016
-* BioHack Academy 3
+* [BioHack Academy 3](http://biohackacademy.github.io/bha3/)
