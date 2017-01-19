@@ -2,9 +2,16 @@ BioHack Academy 4
 
 [Preparations (BHA3)](http://biohackacademy.github.io/bha3/preparations/)
 
-3mm Acrylic Sheets (White)
+
+Acrylic Sheets
+* 3m, White (x10)
+
 M3 Bolts & Nuts
-10mm (x500), 16mm (x100), 20mm (x200), 30mm (x200), 40mm (x200)
+* 10mm (x500)
+* 16mm (x100)
+* 20mm (x200)
+* 30mm (x200)
+* 40mm (x200)
 
 
 
