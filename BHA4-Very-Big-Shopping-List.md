@@ -31,6 +31,7 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 
 |No|Amount|Description|Supplier JP|Cost(¥)|
 | ------------: | ------------: | :------------ | :------------ | ------------: |
+|1|1|Acrylic Sheets, 3mm, white|[Hazaiya](https://www.hazaiya.co.jp/)||
 |1|1|HEPA フィルター|[Monotaro](https://www.monotaro.com/g/01297834/?t.q=HEPA)|32.12|
 |2|1|250 m<sup>3</sup>/h air pump 100V|||
 |3|1|Pre filter (generic kitchen hood filter)|||
