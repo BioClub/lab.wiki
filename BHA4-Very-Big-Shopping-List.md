@@ -5,7 +5,12 @@ General Preparations
 * http://biohackacademy.github.io/bha3/preparations/
 
 - [ ] Electronics: Soldering Iron, Multimeter, Helping Hand, Solder, Heat shrink
-- [ ] Screws & Nuts (M3) 500 x 10mm, 200 x 20mm, 200 x 30mm
+- [ ] Screws & Nuts (M3) 
+- [ ] 10mm (x500)
+- [ ] 16mm (x100)
+- [ ] 20mm (x200)
+- [ ] 30mm (x200)
+- [ ] 40mm (x200)
 - [ ] 3mm Acrylic Sheets (white) _What is max recommended size we can use at the laster cutter?_
 
 Wetware
