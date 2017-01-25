@@ -12,7 +12,6 @@ General Preparations
 - [ ] 20mm (x200)
 - [ ] 30mm (x200)
 - [ ] 40mm (x200)
-- [ ] 3mm Acrylic Sheets (white) _What is max recommended size we can use at the laster cutter?_
 
 |No|#|Description|Size|Thickness|Color|SupplierJP|Cost(¥)|
 | ------------: | ------------: | :------------ | :------------ | :------------ | :------------ | :------------ | ------------: |
