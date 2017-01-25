@@ -15,10 +15,10 @@ General Preparations
 - [ ] 3mm Acrylic Sheets (white) _What is max recommended size we can use at the laster cutter?_
 
 |No|Amount|Description|Size|Thickness|Color|Supplier JP|Cost(¥)|
-| ------------: | ------------: | :------------ | :------------ | :------------ | :------------ | ------------: |
-|1|1|Acrylic Sheet|450 x 600|3mm|white|[Hazaiya](https://www.hazaiya.co.jp/item/10000233.html)|1,270|
-|2|1|Acrylic Sheet|450 x 600|3mm|white (cast)|[Hazaiya](https://www.hazaiya.co.jp/item/10000326.html)|1,640|
-|3|1|Acrylic Sheet|450 x 600|3mm|milky-white (cast)|[https://www.hazaiya.co.jp/item/10000326.html)|1,540|
+| ------------: | ------------: | :------------ | :------------ | :------------ | :------------ | :------------ | ------------: |
+|1|5|Acrylic Sheet|450 x 600|3mm|white|[Hazaiya](https://www.hazaiya.co.jp/item/10000233.html)|1,270|
+|2|5|Acrylic Sheet|450 x 600|3mm|white (cast)|[Hazaiya](https://www.hazaiya.co.jp/item/10000326.html)|1,640|
+|3|5|Acrylic Sheet|450 x 600|3mm|milky-white (cast)|[https://www.hazaiya.co.jp/item/10000326.html)|1,540|
 |4.1|1|Acrylic Sheet|450 x 600|3mm|neon green|[Hazaiya](https://www.hazaiya.co.jp/item/10000494.html)|3,120|
 |4.2|1|Acrylic Sheet|450 x 600|3mm|neon pink|[Hazaiya](https://www.hazaiya.co.jp/item/10000494.html)|3,120|
 |4.3|1|Acrylic Sheet|450 x 600|3mm|neon purple|[Hazaiya](https://www.hazaiya.co.jp/item/10000494.html)|3,120|
