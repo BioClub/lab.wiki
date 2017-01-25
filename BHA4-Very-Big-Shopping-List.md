@@ -22,7 +22,7 @@ https://github.com/BioClub/BHA_SterileHood/blob/master/BoM_Japan.md (x1)
 https://github.com/BioClub/BHA_Webcam_Microscope/blob/master/BoM_Japan.md (x5)
 etc...
 
-_Combine all the parts in one, big list. Update the *Amount* accordingly._
+_Combine all the parts in one, big list. Update the **Amount** accordingly._
 
 |No|Amount|Description|Supplier JP|Cost(¥)|
 | ------------: | ------------: | :------------ | :------------ | ------------: |
