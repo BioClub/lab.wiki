@@ -21,6 +21,8 @@ Sources
 * BoM_Japan.md files (x5)
 https://github.com/BioClub/BHA_SterileHood/blob/master/BoM_Japan.md
 
+|No|Amount|Description|Supplier JP|Cost(¥)|
+| ------------: | ------------: | :------------ | :------------ | ------------: |
 |1|1|HEPA フィルター|[Monotaro](https://www.monotaro.com/g/01297834/?t.q=HEPA)|32.12|
 |2|1|250 m<sup>3</sup>/h air pump 100V|||
 |3|1|Pre filter (generic kitchen hood filter)|||
