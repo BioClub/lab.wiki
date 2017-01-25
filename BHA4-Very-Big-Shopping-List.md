@@ -18,13 +18,14 @@ Wetware
 - [ ] Lab coats
 
 Sources
-* BoM_Japan.md files (x5)
-https://github.com/BioClub/BHA_SterileHood/blob/master/BoM_Japan.md
+https://github.com/BioClub/BHA_SterileHood/blob/master/BoM_Japan.md (x1)
+https://github.com/BioClub/BHA_Webcam_Microscope/blob/master/BoM_Japan.md (x5)
+etc.
 
 |No|Amount|Description|Supplier JP|Cost(¥)|
 | ------------: | ------------: | :------------ | :------------ | ------------: |
 |1|1|HEPA フィルター|[Monotaro](https://www.monotaro.com/g/01297834/?t.q=HEPA)|32.12|
-|2|1|250 m<sup>3</sup>/h air pump 100V|||
+|2|1|␥ 250 m<sup>3</sup>/h air pump 100V|||
 |3|1|Pre filter (generic kitchen hood filter)|||
 |1|1|80 mm ファン(PC用)|[RS Online](http://jp.rs-online.com/web/p/axial-fans/7932418/),[ツクモ](http://shop.tsukumo.co.jp/goods/4937925913084/?cid=Google_S111101),[Monotaro](https://www.monotaro.com/p/7602/6666/?gclid=Cj0KEQiAnvfDBRCXrabLl6-6t-0BEiQAW4SRUMn0TRBx46WJ0-AA60Il2e-1WXhYKi7BNeRlu53ahHcaAkHm8P8HAQ&utm_medium=cpc&utm_source=Adwords&cm_mmc=Adwords-_-cpc-_-PLA-_-76026666&ef_id=WD5JDQAAAFehQ9Pn:20170117083148:s)|3.25|
 |2|1|ロッカースイッチ|[RS Online](https://jp.rs-online.com/mobile/p/rocker-switches/7182247/),[Monotaro](https://www.monotaro.com/g/00163769/?t.q=%83%8D%83b%83J%81%5B%83X%83C%83b%83%60)|¥107|
