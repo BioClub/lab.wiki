@@ -1,22 +1,11 @@
 BioHack Academy 4
 
+Have a look at the preparations.
 [Preparations (BHA3)](http://biohackacademy.github.io/bha3/preparations/)
 
 Make
 * GithHub.com Account (and add to table below)
 * Disqus.com Account
-
-
-Acrylic Sheets
-* 3mm, White (x10) _Size? Max size for FabCafe Lasercutter._
-
-M3 Bolts & Nuts
-* 10mm (x500)
-* 16mm (x100)
-* 20mm (x200)
-* 30mm (x200)
-* 40mm (x200)
-
 
 
 Lessons:
