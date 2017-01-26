@@ -1,7 +1,7 @@
 BioHack Academy 4
 
 Preparations
-*[Preparations (BHA3)](http://biohackacademy.github.io/bha3/preparations/)
+* [Preparations (BHA3)](http://biohackacademy.github.io/bha3/preparations/)
 
 Make
 * GithHub.com Account (and add to table below)
