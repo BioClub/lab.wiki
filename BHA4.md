@@ -1,17 +1,18 @@
 BioHack Academy 4
 
-Have a look at the preparations.
-[Preparations (BHA3)](http://biohackacademy.github.io/bha3/preparations/)
+Preparations
+*[Preparations (BHA3)](http://biohackacademy.github.io/bha3/preparations/)
 
 Make
 * GithHub.com Account (and add to table below)
 * Disqus.com Account
 
+Lessons
+* Link to lessons
 
-Lessons:
-
-Labs:
-Every Tuesday: 15:00? - 21:00 (Lecture from Waag: 18:00 - 20:00)
+Labs
+* Every Tuesday: 15:00? - 21:00 (Lecture from Waag: 18:00 - 20:00)
+* Every Sunday: 14:00? - 18:00?
 
 
 名前 | Name | GitHub Username | Documentation
