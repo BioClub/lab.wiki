@@ -1,17 +1,13 @@
 _A list of all the things we need to run BHA4 at BioClub._
 
 
-General Preparations
+### Things we need:
+
 * http://biohackacademy.github.io/bha3/preparations/
 
 - [ ] Electronics: Soldering Iron, Multimeter, Helping Hand, Solder, Heat shrink
-
-- [ ] Screws & Nuts (M3) 
-- [ ] 10mm (x500)
-- [ ] 16mm (x100)
-- [ ] 20mm (x200)
-- [ ] 30mm (x200)
-- [ ] 40mm (x200)
+- [ ] Screws & Nuts (M3), 10mm (x500), 16mm (x100), 20mm (x200), 30mm (x200), 40mm (x200)
+- [ ] Acrylic Sheets
 
 |No|#|Description|Size|Thickness|Color|SupplierJP|Cost(¥)|
 | ------------: | ------------: | :------------ | :------------ | :------------ | :------------ | :------------ | ------------: |
@@ -24,7 +20,7 @@ General Preparations
 
 
 
-Wetware
+### Wetware
 - [ ] Fridge, freezer and stove
 - [ ] Pressure cooker (6 Liters or more)
 - [ ] Empty glass marmalade or vegetable jars
@@ -33,10 +29,10 @@ Wetware
 - [ ] Labogaz 206
 - [ ] Lab coats
 
-Sources
+### Sources
 - [ ] https://github.com/BioClub/BHA_SterileHood/blob/master/BoM_Japan.md (x1)
 - [ ] https://github.com/BioClub/BHA_Webcam_Microscope/blob/master/BoM_Japan.md (x5)
-- [ ] etc...
+- [ ] etc... (please combine all BoM_Japan)
 
 In the list: Sterile Hood, Incubator, Microscope, Webcam Microscope
 _Combine all the parts in one, big list. Update the **Amount** accordingly._
