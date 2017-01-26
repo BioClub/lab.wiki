@@ -1,1 +1,1 @@
-My nice and shiny BHA4 Documentation.
+This is your personal documentation site. Either use it directly to document your progress, or link to you external documentation site.
