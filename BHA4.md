@@ -1,6 +1,7 @@
-BioHack Academy 4
+# BioHack Academy 4
 
-Preparations
+### Preparations
+
 * [Preparations (BHA3)](http://biohackacademy.github.io/bha3/preparations/)
 
 Make
