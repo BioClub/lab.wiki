@@ -43,27 +43,27 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |2|1|250 m3/h air pump (100V)|相談中|1234567890|
 |3|1|キッチン換気扇フィルター|[Monotaro](https://www.monotaro.com/g/00183987/)|979|
 |4|3|80 mm ファン(PC用)|[Tsukumo](http://shop.tsukumo.co.jp/goods/4937925913084/), [Monotaro](https://www.monotaro.com/g/00866020/)|475|
-|5|7|ロッカースイッチ|[RS Online](https://jp.rs-online.com/mobile/p/rocker-switches/7182247/),[Monotaro](https://www.monotaro.com/g/00163769/?t.q=%83%8D%83b%83J%81%5B%83X%83C%83b%83%60)|¥107|
+|5|8|ロッカースイッチ|[RS Online](https://jp.rs-online.com/mobile/p/rocker-switches/7182247/),[Monotaro](https://www.monotaro.com/g/00163769/?t.q=%83%8D%83b%83J%81%5B%83X%83C%83b%83%60)|¥107|
 |6|3|防水 10kΩ NTK サーミスタ|[RS Online](http://jp.rs-online.com/web/p/thermistors/7062759/)|2.95|
-|7|2|I2C LCD ディスプレイ|[RS Online](http://jp.rs-online.com/web/p/lcd-monochrome-displays/7436134/),[Akizuki](http://akizukidenshi.com/catalog/g/gK-08896/)|8.95|
+|7|3|I2C LCD ディスプレイ|[RS Online](http://jp.rs-online.com/web/p/lcd-monochrome-displays/7436134/),[Akizuki](http://akizukidenshi.com/catalog/g/gK-08896/)|8.95|
 |8|5|MOSFET|[RS Online](http://jp.rs-online.com/web/p/mosfet-transistors/7725412/),[Akizuki](http://akizukidenshi.com/catalog/g/gI-08349/)|¥25|
-|9|8|10K 抵抗|[RS Online](http://jp.rs-online.com/web/p/through-hole-fixed-resistors/4911645/)|0.12|
+|9|11|抵抗 10kΩ|[Akizuki](http://akizukidenshi.com/catalog/g/gR-25103/)|0.03
 |10|2|ダイオード|[RS Online](http://jp.rs-online.com/web/p/rectifier-schottky-diodes/4017383/)|0.19|
-|11|3|タクトスイッチ|[RS Online](http://jp.rs-online.com/web/p/tactile-switches/7581922/),[Amazon](http://amzn.asia/4iplrSu),[Monotaro](https://www.monotaro.com/g/01030421/?t.q=%83%5E%83N%83g%83X%83C%83b%83%60)|0.47|
+|11|4|タクトスイッチ|[RS Online](http://jp.rs-online.com/web/p/tactile-switches/7581922/),[Amazon](http://amzn.asia/4iplrSu),[Monotaro](https://www.monotaro.com/g/01030421/?t.q=%83%5E%83N%83g%83X%83C%83b%83%60)|0.47|
 |12|3|7.5 W 電源|[Monotaro](https://www.monotaro.com/g/00013136/?t.q=dc%20%83A%83_%83v%83%5E%81%5B%207.5v),[Akizuki](http://akizukidenshi.com/catalog/g/gM-02194/)|12.50|
-|13|4|DC ジャック|[Monotaro](https://www.monotaro.com/g/00959124/?t.q=dc%20%83W%83%83%83b%83N)|0.85|
+|13|5|DC ジャック|[Monotaro](https://www.monotaro.com/g/00959124/?t.q=dc%20%83W%83%83%83b%83N)|0.85|
 |14|2|フィルムヒーター|[Monotaro](https://www.monotaro.com/g/01362644/?t.q=%83t%83B%83%8B%83%80%83q%81%5B%83%5E),[Monotaro(ペルチェ素子)](https://www.monotaro.com/g/00363679/?t.q=%83y%83%8B%83%60%83F%91f%8Eq),[Akizuki](http://akizukidenshi.com/catalog/g/gM-08908/)|4.50|
-|15|2|ブレッドボード|[Monotaro](https://www.monotaro.com/g/00345713/?t.q=%83u%83%8C%83b%83h%83%7B%81%5B%83h),[Amazon](http://amzn.asia/0K5IeCB)|2.56|
+|15|3|ブレッドボード|[Monotaro](https://www.monotaro.com/g/00345713/?t.q=%83u%83%8C%83b%83h%83%7B%81%5B%83h),[Amazon](http://amzn.asia/0K5IeCB)|2.56|
 |16|2|ネオジム磁石|ダイソー|¥100|
 |17|2|ポテンショメータ 100Ω 2W|[RS Online](https://jp.rs-online.com/mobile/p/potentiometers/5225254/), [Monotaro](https://www.monotaro.com/g/00365937/)|¥695|
 |18|1|LED(赤)|[RS Online](http://jp.rs-online.com/web/p/visible-leds/3208667/)|¥44.2|
 |19|1|470Ω 抵抗|[RS Online](http://jp.rs-online.com/web/p/through-hole-fixed-resistors/4911291/)|¥25|
 |20|1|回転子|[Monotaro](https://www.monotaro.com/g/00177579/)|¥188-1188|
-|21|8|ゴム足|[Amazon](http://amzn.asia/bm0HBuH), [RS Online](http://jp.rs-online.com/web/p/fixed-height-mounts-feet/4171796/)|¥399|
-|22|3|68Ω 5V 抵抗|[RS Online](http://jp.rs-online.com/web/p/through-hole-fixed-resistors/7629456/)|¥13.36|
+|21|12|ゴム足|[Amazon](http://amzn.asia/bm0HBuH), [RS Online](http://jp.rs-online.com/web/p/fixed-height-mounts-feet/4171796/)|¥399|
+|22|4|6.8kΩ 抵抗|[Akizuki](http://akizukidenshi.com/catalog/g/gR-25682/)|0.02
 |23|1|アロンアルファ|そこらへん [Amazon (普通)](http://amzn.asia/2qJ4oKK) [Amazon (速攻多用途タイプ)](http://amzn.asia/0jpU0Qh)|¥258 or ¥343|
 |24|2|5mm 白 LEDs|[Monotaro](https://www.monotaro.com/g/00959141/)|0.18|
-|25|6|220Ω 抵抗|[Akizuki](http://akizukidenshi.com/catalog/g/gR-25221/)|0.02|
+|25|7|220Ω 抵抗|[Akizuki](http://akizukidenshi.com/catalog/g/gR-25221/)|0.02|
 |26|4|使い捨てカメラのレンズ|カメラ屋さん。|0|
 |27|1|ウェブカメラ | [Amazon](http://amzn.asia/3gSnP2s) | 7.00 
 |28|2|M3 16mm ボルト|[Monotaro](https://www.monotaro.com/g/00010573/)||
@@ -72,10 +72,16 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |31|4|3mm 白 LEDs|[Monotaro](https://www.monotaro.com/g/00959135/)|0.45|
 |32|1|Arduino|[Monotaro](https://www.monotaro.com/g/02359602/),[Akizuki](http://akizukidenshi.com/catalog/g/gM-07385/),[Amazon](http://amzn.asia/hOQyqxl)|12.95|
 |33|2|セメント抵抗|[Monotaro](https://www.monotaro.com/g/02315291), [Akizuki](http://akizukidenshi.com/catalog/g/gR-03719/)|0.64|
-|34|1|ツマミ|[Akizuki](http://akizukidenshi.com/catalog/g/gP-03133)|0.23|
-|35|1|12V 5A 電源|[Monotaro](https://www.monotaro.com/g/00253883/)|38.13|
+|34|2|ツマミ|[Akizuki](http://akizukidenshi.com/catalog/g/gP-03133)|0.23|
+|35|2|12V 5A 電源|[Monotaro](https://www.monotaro.com/g/00253883/)|38.13|
 |36|1|ターミナル|[Akizuki](http://akizukidenshi.com/catalog/g/gC-04364/)|0.6
 |37|1|バナナプラグ付きコード|[Akizuki](http://akizukidenshi.com/catalog/g/gC-05072/)|3.85
 |38|1|アクリル用ノリ|[Amazon](http://amzn.asia/9yvejXB)|
 |39|1|白金線(ステンレスワイヤー)|[Monotaro](https://www.monotaro.com/g/00012243)|90.1
-|40|
+|40|1|DC Brushless motor 800 RPM/V & Electronic Speed Controller|[HobbyKing](https://hobbyking.com/en_us/hobbyking-donkey-st3511-810kv-brushless-power-system-combo.html)|15.22
+|41|1|XT60 メス|[Amazon](http://amzn.asia/28h4DW13)|0.42
+|42|1|フォトリフレクター|[Akizuki](http://akizukidenshi.com/catalog/g/gI-07266/)|1.70
+|43|2|0.01μF コンデンサ|[Akizuki](http://akizukidenshi.com/catalog/g/gP-11150/)|0.14
+|44|2|0.1μF コンデンサ|[Farnell](http://akizukidenshi.com/catalog/g/gP-11154/)|0.14
+|45|
+
