@@ -5,8 +5,8 @@
 * [Preparations](http://biohackacademy.github.io/bha3/preparations/)
 
 ### Make
-* [GitHub.com](github.com) Account (and add to table below)
-* [Disqus.com](disqus.com) Account
+* [GitHub.com](https://github.com) Account (and add to table below)
+* [Disqus.com](https://disqus.com) Account
 
 ### Classes
 * [BHA4 Classes](http://biohackacademy.github.io/bha4/classes/)
