@@ -2,7 +2,7 @@
 * [BHA4 @Waag](http://biohackacademy.github.io)
 
 ### Preparations
-* [Preparations (BHA3)](http://biohackacademy.github.io/bha3/preparations/)
+* [Preparations](http://biohackacademy.github.io/bha3/preparations/)
 
 ### Make
 * [GitHub.com](github.com) Account (and add to table below)
