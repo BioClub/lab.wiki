@@ -40,7 +40,7 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |No|Amount|Description|Supplier JP|Cost(¥)|
 | ------------: | ------------: | :------------ | :------------ | ------------: |
 |1|1|HEPA フィルター|[Monotaro](https://www.monotaro.com/g/01297834/)|￥2690|
-|2|1|250 m3/h air pump (100V)|相談中|1234567890|
+|2|1|換気扇 (25cm x 25 cm)|[Amazon](http://amzn.asia/2ApLOvw)|3270|
 |3|1|キッチン換気扇フィルター|[Monotaro](https://www.monotaro.com/g/00183987/)|979|
 |4|3|80 mm ファン(PC用)|[Tsukumo](http://shop.tsukumo.co.jp/goods/4937925913084/), [Monotaro](https://www.monotaro.com/g/00866020/)|475|
 |5|8|ロッカースイッチ|[RS Online](https://jp.rs-online.com/mobile/p/rocker-switches/7182247/),[Monotaro](https://www.monotaro.com/g/00163769/?t.q=%83%8D%83b%83J%81%5B%83X%83C%83b%83%60)|¥107|
