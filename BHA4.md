@@ -21,4 +21,4 @@
 
 名前 | Name | GitHub Username | Documentation
 ------------ | ------------- | ------------- | -------------
-ゲオアグ　トレメル | Georg Tremmel | [trembl](http://www.github.com/trembl) | [trembl](www.github.com/trembl) 
+ゲオアグ　トレメル | Georg Tremmel | [trembl](http://www.github.com/trembl) | [BHA4 Georg Tremmel](https://github.com/BioClub/lab/wiki/BHA4-Georg-Tremmel) 
