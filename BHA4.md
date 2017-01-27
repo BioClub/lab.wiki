@@ -22,4 +22,3 @@
 名前 | Name | GitHub Username | Documentation
 ------------ | ------------- | ------------- | -------------
 ゲオアグ　トレメル | Georg Tremmel | [trembl](http://www.github.com/trembl) | [BHA4 Georg Tremmel](https://github.com/BioClub/lab/wiki/BHA4-Georg-Tremmel) 
-||Seiko Tambara|poyanf|
