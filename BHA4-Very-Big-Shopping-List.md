@@ -50,8 +50,8 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |9|11|抵抗 10kΩ|[Akizuki](http://akizukidenshi.com/catalog/g/gR-25103/)|0.03
 |10|2|ダイオード|[RS Online](http://jp.rs-online.com/web/p/rectifier-schottky-diodes/4017383/)|0.19|
 |11|4|タクトスイッチ|[RS Online](http://jp.rs-online.com/web/p/tactile-switches/7581922/),[Amazon](http://amzn.asia/4iplrSu),[Monotaro](https://www.monotaro.com/g/01030421/?t.q=%83%5E%83N%83g%83X%83C%83b%83%60)|0.47|
-|12|3|7.5 W 電源|[Monotaro](https://www.monotaro.com/g/00013136/?t.q=dc%20%83A%83_%83v%83%5E%81%5B%207.5v),[Akizuki](http://akizukidenshi.com/catalog/g/gM-02194/)|12.50|
-|13|5|DC ジャック|[Monotaro](https://www.monotaro.com/g/00959124/?t.q=dc%20%83W%83%83%83b%83N)|0.85|
+|12|4|7.5 W 電源|[Monotaro](https://www.monotaro.com/g/00013136/?t.q=dc%20%83A%83_%83v%83%5E%81%5B%207.5v),[Akizuki](http://akizukidenshi.com/catalog/g/gM-02194/)|12.50|
+|13|6|DC ジャック|[Monotaro](https://www.monotaro.com/g/00959124/?t.q=dc%20%83W%83%83%83b%83N)|0.85|
 |14|2|フィルムヒーター|[Monotaro](https://www.monotaro.com/g/01362644/?t.q=%83t%83B%83%8B%83%80%83q%81%5B%83%5E),[Monotaro(ペルチェ素子)](https://www.monotaro.com/g/00363679/?t.q=%83y%83%8B%83%60%83F%91f%8Eq),[Akizuki](http://akizukidenshi.com/catalog/g/gM-08908/)|4.50|
 |15|3|ブレッドボード|[Monotaro](https://www.monotaro.com/g/00345713/?t.q=%83u%83%8C%83b%83h%83%7B%81%5B%83h),[Amazon](http://amzn.asia/0K5IeCB)|2.56|
 |16|2|ネオジム磁石|ダイソー|¥100|
@@ -62,10 +62,10 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |21|12|ゴム足|[Amazon](http://amzn.asia/bm0HBuH), [RS Online](http://jp.rs-online.com/web/p/fixed-height-mounts-feet/4171796/)|¥399|
 |22|4|6.8kΩ 抵抗|[Akizuki](http://akizukidenshi.com/catalog/g/gR-25682/)|0.02
 |23|1|アロンアルファ|そこらへん [Amazon (普通)](http://amzn.asia/2qJ4oKK) [Amazon (速攻多用途タイプ)](http://amzn.asia/0jpU0Qh)|¥258 or ¥343|
-|24|2|5mm 白 LEDs|[Monotaro](https://www.monotaro.com/g/00959141/)|0.18|
-|25|7|220Ω 抵抗|[Akizuki](http://akizukidenshi.com/catalog/g/gR-25221/)|0.02|
+|24|3|5mm 白 LEDs|[Monotaro](https://www.monotaro.com/g/00959141/)|0.18|
+|25|8|220Ω 抵抗|[Akizuki](http://akizukidenshi.com/catalog/g/gR-25221/)|0.02|
 |26|4|使い捨てカメラのレンズ|カメラ屋さん。|0|
-|27|1|ウェブカメラ | [Amazon](http://amzn.asia/3gSnP2s) | 7.00 
+|27|2|ウェブカメラ | [Amazon](http://amzn.asia/3gSnP2s) | 7.00 
 |28|2|M3 16mm ボルト|[Monotaro](https://www.monotaro.com/g/00010573/)||
 |29|1|M3 10 mm ボルト|[Monotaro](https://www.monotaro.com/g/00010573/)||
 |30|3|M3 ナット|[Monotaro](https://www.monotaro.com/g/00010503/)||
@@ -83,5 +83,5 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |42|1|フォトリフレクター|[Akizuki](http://akizukidenshi.com/catalog/g/gI-07266/)|1.70
 |43|2|0.01μF コンデンサ|[Akizuki](http://akizukidenshi.com/catalog/g/gP-11150/)|0.14
 |44|2|0.1μF コンデンサ|[Farnell](http://akizukidenshi.com/catalog/g/gP-11154/)|0.14
-|45|
+|45|1 | 4.7 GB DVD-R (track pitch 0.74 microns) or 1,000 lines/mm grating|[Amazon](http://amzn.asia/887x0K1) | 14.00 
 
