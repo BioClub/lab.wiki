@@ -4,16 +4,17 @@
 ### Preparations
 * [Preparations (BHA3)](http://biohackacademy.github.io/bha3/preparations/)
 
-Make
+### Make
 * [GitHub.com](github.com) Account (and add to table below)
 * [Disqus.com](disqus.com) Account
 
-Classes
+### Classes
 * [BHA4 Classes](http://biohackacademy.github.io/bha4/classes/)
 
+### Organisms
 * [Organisms](http://biohackacademy.github.io/bha4/organisms/)
 
-Labs
+### Labs
 * Every Tuesday: 14:00? - 21:00 (Lecture from Waag: 18:00 - 20:00)
 * Every Sunday: 14:00? - 18:00?
 
