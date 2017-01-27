@@ -27,3 +27,4 @@
 大田　章雄|Akio Ohta|[Drunkar](https://github.com/Drunkar)|None
 丹原　成子|Seiko Tambara|[poyanf](https://github.com/poyanf)|None
 島田　清夏|Sayaka Shimada|[SayakaS](https://github.com/SayakaS)|None
+斎藤　夏美 | Natsumi Saito | nachara723 | None
