@@ -22,7 +22,7 @@
 名前 | Name | GitHub Username | Documentation
 ------------ | ------------- | ------------- | -------------
 ゲオアグ　トレメル | Georg Tremmel | [trembl](http://www.github.com/trembl) | [BHA4 Georg Tremmel](https://github.com/BioClub/lab/wiki/BHA4-Georg-Tremmel) 
-金子颯汰|Sota Kaneko|[sotakaneko0808](https://github.com/sotakaneko0808)|None
+金子颯汰|Sota Kaneko|[sotakaneko0808](https://github.com/sotakaneko0808)|[BHA4 Sota Kaneko](BHA4-Sota-Kaneko)
 後　雄大|Yudai Ushiro|[behindkun](https://github.com/behindkun)|None
 大田　章雄|Akio Ohta|[Drunkar](https://github.com/Drunkar)|None
 丹原　成子|Seiko Tambara|[poyanf](https://github.com/poyanf)|None
