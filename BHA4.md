@@ -23,3 +23,4 @@
 ------------ | ------------- | ------------- | -------------
 ゲオアグ　トレメル | Georg Tremmel | [trembl](http://www.github.com/trembl) | [BHA4 Georg Tremmel](https://github.com/BioClub/lab/wiki/BHA4-Georg-Tremmel) 
 金子颯汰|Sota Kaneko|[sotakaneko0808](https://github.com/sotakaneko0808)|None
+後　雄大|Yudai Ushiro|[behindkun](https://github.com/behindkun)|None
