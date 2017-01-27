@@ -22,3 +22,4 @@
 名前 | Name | GitHub Username | Documentation
 ------------ | ------------- | ------------- | -------------
 ゲオアグ　トレメル | Georg Tremmel | [trembl](http://www.github.com/trembl) | [BHA4 Georg Tremmel](https://github.com/BioClub/lab/wiki/BHA4-Georg-Tremmel) 
+金子颯汰|Sota Kaneko|[sotakaneko0808](https://github.com/sotakaneko0808)|None|
