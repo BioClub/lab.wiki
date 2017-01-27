@@ -34,7 +34,7 @@ _A list of all the things we need to run BHA4 at BioClub._
 - [ ] https://github.com/BioClub/BHA_Webcam_Microscope/blob/master/BoM_Japan.md (x5)
 - [ ] etc... (please combine all BoM_Japan)
 
-In the list: Sterile Hood, Incubator, Microscope, Webcam Microscope, Stirrer, Thermocycler, Gel Box　　　
+In the list: Sterile Hood, Incubator, Microscope, Webcam Microscope, Stirrer, Thermocycler, Gel Box, Centrifuge   
 _Combine all the parts in one, big list. Update the **Amount** accordingly._
 
 |No|Amount|Description|Supplier JP|Cost(¥)|
