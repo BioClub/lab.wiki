@@ -84,4 +84,4 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |43|2|0.01μF コンデンサ|[Akizuki](http://akizukidenshi.com/catalog/g/gP-11150/)|0.14
 |44|2|0.1μF コンデンサ|[Farnell](http://akizukidenshi.com/catalog/g/gP-11154/)|0.14
 |45|1|分光器 (1000本/mm|[Amazon](http://amzn.asia/ihlzEbe) | 14.00 
-
+|46|1|熱収縮チューブ|[Amazon](http://amzn.asia/askXKcZ)|145|
