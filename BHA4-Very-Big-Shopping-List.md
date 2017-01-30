@@ -37,8 +37,8 @@ _A list of all the things we need to run BHA4 at BioClub._
 In the list: Sterile Hood, Incubator, Microscope, Webcam Microscope, Stirrer, Thermocycler, Gel Box, Centrifuge, Webcam Spectrophotometer      
 _Combine all the parts in one, big list. Update the **Amount** accordingly._
 
-|No|Amount|Description|Supplier JP|Cost(¥)|
-| ------------: | ------------: | :------------ | :------------ | ------------: |
+|No|Amount|Description|Supplier JP|Cost(¥)|NOTES|
+| ------------: | ------------: | :------------ | :------------ | ------------: | ------------: |
 |1|1|HEPA フィルター|[Monotaro](https://www.monotaro.com/g/01297834/)|￥2690|
 |2|1|換気扇 (25cm x 25 cm)|[Amazon](http://amzn.asia/2ApLOvw)|3270|
 |3|1|キッチン換気扇フィルター|[Monotaro](https://www.monotaro.com/g/00183987/)|979|
@@ -50,7 +50,7 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |9|11|抵抗 10kΩ|[Akizuki](http://akizukidenshi.com/catalog/g/gR-25103/)|0.03
 |10|2|ダイオード|[RS Online](http://jp.rs-online.com/web/p/rectifier-schottky-diodes/4017383/)|0.19|
 |11|4|タクトスイッチ|[RS Online](http://jp.rs-online.com/web/p/tactile-switches/7581922/),[Amazon](http://amzn.asia/4iplrSu),[Monotaro](https://www.monotaro.com/g/01030421/?t.q=%83%5E%83N%83g%83X%83C%83b%83%60)|0.47|
-|12|4|7.5 W 電源|[Monotaro](https://www.monotaro.com/g/00013136/?t.q=dc%20%83A%83_%83v%83%5E%81%5B%207.5v),[Akizuki](http://akizukidenshi.com/catalog/g/gM-02194/)|12.50|
+|12|4|7.5 W 電源|[Monotaro](https://www.monotaro.com/g/00013136/?t.q=dc%20%83A%83_%83v%83%5E%81%5B%207.5v),[Akizuki](http://akizukidenshi.com/catalog/g/gM-02194/)|12.50|NOT ORDERED YET|
 |13|6|DC ジャック|[Monotaro](https://www.monotaro.com/g/00959124/?t.q=dc%20%83W%83%83%83b%83N)|0.85|
 |14|2|フィルムヒーター|[Monotaro](https://www.monotaro.com/g/01362644/?t.q=%83t%83B%83%8B%83%80%83q%81%5B%83%5E),[Monotaro(ペルチェ素子)](https://www.monotaro.com/g/00363679/?t.q=%83y%83%8B%83%60%83F%91f%8Eq),[Akizuki](http://akizukidenshi.com/catalog/g/gM-08908/)|4.50|
 |15|3|ブレッドボード|[Monotaro](https://www.monotaro.com/g/00345713/?t.q=%83u%83%8C%83b%83h%83%7B%81%5B%83h),[Amazon](http://amzn.asia/0K5IeCB)|2.56|
@@ -64,7 +64,7 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |23|1|アロンアルファ|そこらへん [Amazon (普通)](http://amzn.asia/2qJ4oKK) [Amazon (速攻多用途タイプ)](http://amzn.asia/0jpU0Qh)|¥258 or ¥343|
 |24|3|5mm 白 LEDs|[Monotaro](https://www.monotaro.com/g/00959141/)|0.18|
 |25|8|220Ω 抵抗|[Akizuki](http://akizukidenshi.com/catalog/g/gR-25221/)|0.02|
-|26|4|使い捨てカメラのレンズ|カメラ屋さん。|0|
+|26|4|使い捨てカメラのレンズ|カメラ屋さん。|0|NOT ORDERED? YET|
 |27|2|ウェブカメラ | [Amazon](http://amzn.asia/3gSnP2s) | 7.00 
 |28|2|M3 16mm ボルト|[Monotaro](https://www.monotaro.com/g/00010573/)||
 |29|1|M3 10 mm ボルト|[Monotaro](https://www.monotaro.com/g/00010573/)||
@@ -73,12 +73,12 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |32|1|Arduino|[Monotaro](https://www.monotaro.com/g/02359602/),[Akizuki](http://akizukidenshi.com/catalog/g/gM-07385/),[Amazon](http://amzn.asia/hOQyqxl)|12.95|
 |33|2|セメント抵抗|[Monotaro](https://www.monotaro.com/g/02315291), [Akizuki](http://akizukidenshi.com/catalog/g/gR-03719/)|0.64|
 |34|2|ツマミ|[Akizuki](http://akizukidenshi.com/catalog/g/gP-03133)|0.23|
-|35|2|12V 5A 電源|[Monotaro](https://www.monotaro.com/g/00253883/)|38.13|
+|35|2|12V 5A 電源|[Monotaro](https://www.monotaro.com/g/00253883/)|38.13|NOT ORDERED YET|
 |36|1|ターミナル|[Akizuki](http://akizukidenshi.com/catalog/g/gC-04364/)|0.6
 |37|1|バナナプラグ付きコード|[Akizuki](http://akizukidenshi.com/catalog/g/gC-05072/)|3.85
 |38|1|アクリル用ノリ|[Amazon](http://amzn.asia/9yvejXB)|
 |39|1|白金線(ステンレスワイヤー)|[Monotaro](https://www.monotaro.com/g/00012243)|90.1
-|40|1|DC Brushless motor 800 RPM/V & Electronic Speed Controller|[HobbyKing](https://hobbyking.com/en_us/hobbyking-donkey-st3511-810kv-brushless-power-system-combo.html)|15.22
+|40|1|DC Brushless motor 800 RPM/V & Electronic Speed Controller|[HobbyKing](https://hobbyking.com/en_us/hobbyking-donkey-st3511-810kv-brushless-power-system-combo.html)|15.22|NOT ORDERED YET|
 |41|1|XT60 メス|[Amazon](http://amzn.asia/28h4DW13)|0.42
 |42|1|フォトリフレクター|[Akizuki](http://akizukidenshi.com/catalog/g/gI-07266/)|1.70
 |43|2|0.01μF コンデンサ|[Akizuki](http://akizukidenshi.com/catalog/g/gP-11150/)|0.14
