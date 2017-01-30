@@ -83,5 +83,5 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |42|1|フォトリフレクター|[Akizuki](http://akizukidenshi.com/catalog/g/gI-07266/)|1.70
 |43|2|0.01μF コンデンサ|[Akizuki](http://akizukidenshi.com/catalog/g/gP-11150/)|0.14
 |44|2|0.1μF コンデンサ|[Farnell](http://akizukidenshi.com/catalog/g/gP-11154/)|0.14
-|45|1 | 4.7 GB DVD-R (track pitch 0.74 microns) or 1,000 lines/mm grating|[Amazon](http://amzn.asia/887x0K1) | 14.00 
+|45|1|分光器 (1000本/mm|[Amazon](http://amzn.asia/ihlzEbe) | 14.00 
 
