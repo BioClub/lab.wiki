@@ -1,3 +1,5 @@
-I am a student at Yasuaki Kakehi Lab in SFC, Keio Univ.
+Nice to meet you!
+I am studying interaction design at Yasuaki Kakehi Lab in SFC, Keio Univ.
+At this point, I hope I can use Bio Hacking for Human Augumentation.
 
 [works](http://hana-folio.tumblr.com)
