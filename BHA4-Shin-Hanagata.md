@@ -1,5 +1,5 @@
-Nice to meet you!\n
-I am studying interaction design at Yasuaki Kakehi Lab in SFC, Keio Univ.\n
-At this point, I hope I can use Bio Hacking for Human Augumentation.\n
+Nice to meet you!<d>
+I am studying interaction design at Yasuaki Kakehi Lab in SFC, Keio Univ.<d>
+At this point, I hope I can use Bio Hacking for Human Augumentation.<d>
 
 [works](http://hana-folio.tumblr.com)
