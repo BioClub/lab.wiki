@@ -18,7 +18,7 @@
 * Every Tuesday: 14:00? - 21:00 (Lecture from Waag: 18:00 - 20:00)
 * Every Sunday: 14:00? - 18:00?
 
-### Let's make a [Wish List](wishlist) for the lab!
+### Let's make a [Wish List](wishlist) for the lab!    
 
 
 
