@@ -25,7 +25,7 @@
 金子颯汰|Sota Kaneko|[sotakaneko0808](https://github.com/sotakaneko0808)|[BHA4 Sota Kaneko](BHA4-Sota-Kaneko)
 後　雄大|Yudai Ushiro|[behindkun](https://github.com/behindkun)|None
 大田　章雄|Akio Ohta|[Drunkar](https://github.com/Drunkar)|None
-丹原　成子|Seiko Tambara|[poyanf](https://github.com/poyanf)|None
+丹原　成子|Seiko Tambara|[poyanf](https://github.com/poyanf)|[BHA4 Seiko Tambara](BHA4-Seiko-Tambara)
 島田　清夏|Sayaka Shimada|[SayakaS](https://github.com/SayakaS)|None
 斎藤　夏美 | Natsumi Saito | [nachara723](https://github.com/nachara723) | None
 Alvin Cheung | Alvin Cheung | [alvn](https://github.com/alvn) | None
