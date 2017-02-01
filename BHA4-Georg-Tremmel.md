@@ -1,6 +1,6 @@
 #### Class 1
 ```
-Homework: Design a Test Tube Rack
+**Homework** Design a Test Tube Rack
 ```
 Ideas
 * Origami
