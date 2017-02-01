@@ -20,21 +20,14 @@ Homework _until Feb. 6th 2017_
   * _Materials_ Plastic? Metal? Paper? Origami Test Tube Rack?
   * Found objects? Can we re-use existing objects as Test Tube Rack?
 
-
-
-### Organisms
-* [Organisms](http://biohackacademy.github.io/bha4/organisms/)
-
-
-
-### Let's make a [Wish List](wishlist) for the lab!    
+   
 
 
 
 
-名前 | Name | GitHub Username | Documentation
------------- | ------------- | ------------- | -------------
-ゲオアグ　トレメル | Georg Tremmel | [trembl](http://www.github.com/trembl) | [BHA4 Georg Tremmel](https://github.com/BioClub/lab/wiki/BHA4-Georg-Tremmel) 
+名前 | Name | GitHub Username | Documentation | Devices
+------------ | ------------- | ------------- | ------------- | -------------
+ゲオアグ　トレメル | Georg Tremmel | [trembl](http://www.github.com/trembl) | [BHA4 Georg Tremmel](https://github.com/BioClub/lab/wiki/BHA4-Georg-Tremmel) | Centrifuge, Peristaltic Pump 
 金子颯汰|Sota Kaneko|[sotakaneko0808](https://github.com/sotakaneko0808)|[BHA4 Sota Kaneko](BHA4-Sota-Kaneko)
 後　雄大|Yudai Ushiro|[behindkun](https://github.com/behindkun)|None
 大田　章雄|Akio Ohta|[Drunkar](https://github.com/Drunkar)|None
