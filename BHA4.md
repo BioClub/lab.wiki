@@ -15,7 +15,11 @@ Homework _until Feb. 6th 2017_
 * Join global [BHA Facebook Group](https://www.facebook.com/groups/biohackacademy/) 
 * Build Sterile Hood (Tuesday || Sunday)
 * Design/Make Test Tube Holder
-  * Suggestions
+  * _Suggestions_
+  * What kind of Test Tubes are there? Size? Diameter?
+  * Production Method? 3D Print? Laser Cut? Hand-made?
+  * Materials? Plastic? Metal? Paper? Origami Test Tube holder?
+  * Found objects? Can we re-use existing objects as Test Tube holders?
 
 
 
