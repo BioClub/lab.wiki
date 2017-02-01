@@ -29,7 +29,7 @@ Calcium Carbonate | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/
 |  Thiosulfate | 250 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/honeywell/217263?lang=en®ion=NL) | Lab stores | https://www.amazon.com/Hanna-Instrument-HI70439-Thiosulfate-Solution/dp/B0085XM8HC/ref=sr_1_7?s=industrial&ie=UTF8&qid=1419354374&sr=1-7&keywords=thiosulfate | |  |
 |  Phenol Red | 50 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/32661?lang=en®ion=NL) | pH indicator for swimingpools | https://www.amazon.com/Phenol-Red-pH-Indicator-500ml/dp/B00BAF8IQW | |  |
 |  Sea salt | 1 kg | | Supermarkets | https://www.ah.nl/producten/product/wi172378/ah-zeezout | |  |
-|  Safranin | | 25 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/84120?lang=en®ion=NL) | Gram staining kit | https://www.amazon.com/Grams-Safranin-Stain-250-mL/dp/B0017U7W6W | |  |
+|  Safranin | 25 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/84120?lang=en®ion=NL) | Gram staining kit | https://www.amazon.com/Grams-Safranin-Stain-250-mL/dp/B0017U7W6W | |  |
 |  Crystal Violet | 100 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/v5265?lang=en®ion=NL) | Aquarium stores | https://www.amazon.com/Methylene-Microscope-Slide-Stain-Solution/dp/B0012GU0VK | |  |
 |  Methylene blue | 100 mL | | Aquarium stores | https://www.amazon.com/Methylene-Microscope-Slide-Stain-Solution/dp/B0012GU0VK | |  |
 |  Iodine | 100 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/318981?lang=en®ion=NL) | Drug stores | https://www.vitaminstore.nl/Health/Vitaminen-en-mineralen/mineralen/Biotics-vloeibaar-jodium-kaliumjodide/P196639 | |  |
@@ -42,6 +42,6 @@ Calcium Carbonate | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/
 |  Sugar (sucrose) | 1 kg | |  | Supermarkets | https://www.ah.nl/producten/product/wi60156/ah-basic-kristalsuiker | |  |
 |  L-ascorbic acid, Vitamin C | 1 bottle | |  | Drug stores | https://www.kruidvat.nl/kruidvat-vitamine-c-1000-tabletten/p/57627 | |  |
 |  Starch | 1 kg | |  | Supermarkets | https://www.ah.nl/producten/product/wi36642/honig-aardappelzetmeel | |  |
-|   | |  | |  | |  | |  | |
+|  | |  | |  | |  | |  | |
 |  GMO kit | 1 | BioRad | http://www.bio-rad.com/en-nl/product/pglo-bacterial-transformation-kit | Other bio suppliers | http://www.the-odin.com/diy-bacterial-gene-engineering-crispr-kit/ | http://www.edvotek.com/331?sc=2&category=1795 | |
 |  PCR kit | 1 | BioRad | http://www.bio-rad.com/en-us/product/forensic-dna-fingerprinting-kit | | http://www.carolina.com/pcr-kits/forensic-pcr-investigation-kit/FAM_211400.pr?question= | https://www.jenabioscience.com/molecular-biology/standard-pcr/school-and-demo-kits/pcr-268-pcr-demo-kit-male-female-dna-discrimination | http://www.edvotek.com/369?sc=2&category=1795 |
