@@ -27,7 +27,7 @@ Homework _until Feb. 6th 2017_
 
 名前 | Name | GitHub Username | Documentation | Devices
 ------------ | ------------- | ------------- | ------------- | -------------
-ゲオアグ　トレメル | Georg Tremmel | [trembl](http://www.github.com/trembl) | [😃](https://github.com/BioClub/lab/wiki/BHA4-Georg-Tremmel) | Centrifuge, Peristaltic Pump 
+ゲオアグ　トレメル | Georg Tremmel | [trembl](http://www.github.com/trembl) | [🤖😷😃](https://github.com/BioClub/lab/wiki/BHA4-Georg-Tremmel) | Centrifuge, Peristaltic Pump 
 金子颯汰|Sota Kaneko|[sotakaneko0808](https://github.com/sotakaneko0808)|[BHA4 Sota Kaneko](BHA4-Sota-Kaneko)
 後　雄大|Yudai Ushiro|[behindkun](https://github.com/behindkun)|None
 大田　章雄|Akio Ohta|[Drunkar](https://github.com/Drunkar)|None
