@@ -4,7 +4,13 @@ _Forked from [Microbiology Practical Materials](http://biohackacademy.github.io/
 |  **Compound**, **Generic name** | **Recommended Amount** | **Professional Supplier** | **DIY** | |  | |  |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |   | |  | |  | |  | |  | |
-|  Bacteriological Agar | 0.5 kg | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/a6686?lang=en®ion=NL) | Grocery shop | https://www.amazon.com/Foods-Agar-Powder-Ounce-Bottle/dp/B000MGSJ5A/ref=sr_1_1_s_it?s=hpc&ie=UTF8&qid=1481895370&sr=1-1&keywords=agar+agar | https://www.amazon.com/NOW-Foods-Guar-Powder-Ounces/dp/B0015BWIZS?th=1 | https://www.amazon.com/Foods-Agar-Powder-Ounce-Bottle/dp/B000MGSJ5A/ref=sr_1_1_s_it?s=hpc&ie=UTF8&qid=1481895370&sr=1-1&keywords=agar+agar |
+|  Bacteriological Agar | 0.5 kg | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/a6686?lang=en®ion=NL) | 
+
+Grocery shop 
+[1](https://www.amazon.com/Foods-Agar-Powder-Ounce-Bottle/dp/B000MGSJ5A/ref=sr_1_1_s_it?s=hpc&ie=UTF8&qid=1481895370&sr=1-1&keywords=agar+agar)
+[2](https://www.amazon.com/NOW-Foods-Guar-Powder-Ounces/dp/B0015BWIZS?th=1) [3](https://www.amazon.com/Foods-Agar-Powder-Ounce-Bottle/dp/B000MGSJ5A/ref=sr_1_1_s_it?s=hpc&ie=UTF8&qid=1481895370&sr=1-1&keywords=agar+agar)
+|
+
 |  CaCl2, calcium chloride | 1 L | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/c1016?lang=en®ion=NL) | Cheese making | http://www.vanderkooyjubbega.nl/calsium-chloride-1-liter-e-509.html | |  |
 |  CaCO3, Calcium Carbonate | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/honeywell/c6763?lang=en®ion=NL) | Paint pigment | https://www.amazon.com/Calcium-Carbonate-Additive-ORGANIC-content/dp/B00PKLH5D4?th=1 | |  |
 |  Citric Acid | 100 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sial/251275?lang=en®ion=NL) | Dietary supplement | https://www.bol.com/nl/p/tendo-citroenzuur-poeder-800-gr-voedingssupplement/9200000005139341/ | |  |
@@ -36,7 +42,7 @@ _Forked from [Microbiology Practical Materials](http://biohackacademy.github.io/
 |  H2O2, Hydrogen peroxide (3%) | | | Drug stores | https://www.kruidvat.nl/kruidvat-3-waterstofperoxide/p/2640079 | |  |
 |  Distilled water | 50 L | |  | Supermarkets | https://www.ah.be/producten/product/wi222589/sel-gedemineraliseerd-water | |  |
 |  Ethanol (70%) | 10L | |  | Drug stores | https://www.kruidvat.nl/kruidvat-70-alcohol-ketonatus/p/2639904 | https://www.deweegschaal.nl/chempropack/alcohol-70-ethanol-10-isopropanol-250ml | https://www.drogist.nl/tendo-alcohol-70-gedenatureerd-120-ml.htm?utm_source=beslist.nl&utm_medium=feed&utm_campaign=vergelijken&utm_content=default3 |
-|  Glycerol / glycerine | -20 stock | 1 L | |  | Drug stores | https://www.drogistplein.nl/gezondheid/vloeistoffen/tendo-glycerine-kamferspiritus/G3_H13_C1455_P733491/?channable=e5101.NzMzNDkx&gclid=CjwKEAiAvs7CBRC24rao6bGCoiASJABaCt5DbczTAaD9dZNVLoCNPqUTIzu_p_oZIowN6uShQJ2ceBoCShHw_wcB | |  |
+|  Glycerol / glycerine | -20 stock, 1 L | |  | Drug stores | https://www.drogistplein.nl/gezondheid/vloeistoffen/tendo-glycerine-kamferspiritus/G3_H13_C1455_P733491/?channable=e5101.NzMzNDkx&gclid=CjwKEAiAvs7CBRC24rao6bGCoiASJABaCt5DbczTAaD9dZNVLoCNPqUTIzu_p_oZIowN6uShQJ2ceBoCShHw_wcB | |  |
 |  Dishwasher Liquid | 1 bottle | |  | Supermarkets | https://www.ah.nl/producten/product/wi396797/dreft-afwasmiddel-original | |  |
 |  Sugar (sucrose) | 1 kg | |  | Supermarkets | https://www.ah.nl/producten/product/wi60156/ah-basic-kristalsuiker | |  |
 |  L-ascorbic acid, Vitamin C | 1 bottle | |  | Drug stores | https://www.kruidvat.nl/kruidvat-vitamine-c-1000-tabletten/p/57627 | |  |
