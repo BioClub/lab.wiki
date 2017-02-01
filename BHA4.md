@@ -1,11 +1,10 @@
-[BioHack Academy 4 / Waag Main Site](http://biohackacademy.github.io)
+[BioHack Academy 4 / Waag Main Site](http://biohackacademy.github.io) [BHA4 Classes](http://biohackacademy.github.io/bha4/classes/)
+
 
 ### Meeting Times
 * Tuesdays 14:00 - 20:00
 * Sundays 14:00 - 18:00
 
-### Classes
-* [BHA4 Classes](http://biohackacademy.github.io/bha4/classes/)
 
 ### [Class 1 - Introduction](http://biohackacademy.github.io/bha4/class/1/)
 
