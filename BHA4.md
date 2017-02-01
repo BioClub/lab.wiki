@@ -23,7 +23,7 @@ Homework _until Feb. 6th 2017_
    
 
 
-
+### Participant Information
 
 名前 | Name | GitHub Username | Documentation | Devices
 ------------ | ------------- | ------------- | ------------- | -------------
