@@ -9,13 +9,13 @@
 
 ### [Class 1 - Introduction](http://biohackacademy.github.io/bha4/class/1/)
 
-Homework (until Feb. 6th 2017)
+Homework _until Feb. 6th 2017_
 * Make [GitHub.com] Account (https://github.com) Account (and add to table below)
 * Make [Disqus.com](https://disqus.com) Account
 * Join global [BHA Facebook Group](https://www.facebook.com/groups/biohackacademy/) 
 * Build Sterile Hood (Tuesday || Sunday)
 * Design/Make Test Tube Holder
-* * Suggestions
+  * Suggestions
 
 
 
