@@ -28,12 +28,12 @@ _Forked from [Microbiology Practical Materials](http://biohackacademy.github.io/
 |  Thiosulfate | 250 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/honeywell/217263?lang=en®ion=NL) | Lab stores | https://www.amazon.com/Hanna-Instrument-HI70439-Thiosulfate-Solution/dp/B0085XM8HC/ref=sr_1_7?s=industrial&ie=UTF8&qid=1419354374&sr=1-7&keywords=thiosulfate | |  |
 |  Phenol Red | 50 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/32661?lang=en®ion=NL) | pH indicator for swimingpools | https://www.amazon.com/Phenol-Red-pH-Indicator-500ml/dp/B00BAF8IQW | |  |
 |  Sea salt | 1 kg | | Supermarkets | https://www.ah.nl/producten/product/wi172378/ah-zeezout | |  |
-|  Safranin | Gram staining | 25 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/84120?lang=en®ion=NL) | Gram staining kit | https://www.amazon.com/Grams-Safranin-Stain-250-mL/dp/B0017U7W6W | |  |
-|  Crystal Violet | Gram staining | 100 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/v5265?lang=en®ion=NL) | Aquarium stores | https://www.amazon.com/Methylene-Microscope-Slide-Stain-Solution/dp/B0012GU0VK | |  |
-|  Methylene blue | Loeffler staining | 100 mL | | Aquarium stores | https://www.amazon.com/Methylene-Microscope-Slide-Stain-Solution/dp/B0012GU0VK | |  |
+|  Safranin | | 25 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/84120?lang=en®ion=NL) | Gram staining kit | https://www.amazon.com/Grams-Safranin-Stain-250-mL/dp/B0017U7W6W | |  |
+|  Crystal Violet | 100 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/v5265?lang=en®ion=NL) | Aquarium stores | https://www.amazon.com/Methylene-Microscope-Slide-Stain-Solution/dp/B0012GU0VK | |  |
+|  Methylene blue | 100 mL | | Aquarium stores | https://www.amazon.com/Methylene-Microscope-Slide-Stain-Solution/dp/B0012GU0VK | |  |
 |  Iodine | 100 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/318981?lang=en®ion=NL) | Drug stores | https://www.vitaminstore.nl/Health/Vitaminen-en-mineralen/mineralen/Biotics-vloeibaar-jodium-kaliumjodide/P196639 | |  |
-|  Acetone | |  | | Drug stores | https://www.kruidvat.nl/kruidvat-aceton/p/2640065 | |  |
-|  H2O2, Hydrogen peroxide (3%) | Iodine Clock reaction | |  | | Drug stores | https://www.kruidvat.nl/kruidvat-3-waterstofperoxide/p/2640079 | |  |
+|  Acetone | | | Drug stores | https://www.kruidvat.nl/kruidvat-aceton/p/2640065 | |  |
+|  H2O2, Hydrogen peroxide (3%) | | | Drug stores | https://www.kruidvat.nl/kruidvat-3-waterstofperoxide/p/2640079 | |  |
 |  Distilled water | 50 L | |  | Supermarkets | https://www.ah.be/producten/product/wi222589/sel-gedemineraliseerd-water | |  |
 |  Ethanol (70%) | 10L | |  | Drug stores | https://www.kruidvat.nl/kruidvat-70-alcohol-ketonatus/p/2639904 | https://www.deweegschaal.nl/chempropack/alcohol-70-ethanol-10-isopropanol-250ml | https://www.drogist.nl/tendo-alcohol-70-gedenatureerd-120-ml.htm?utm_source=beslist.nl&utm_medium=feed&utm_campaign=vergelijken&utm_content=default3 |
 |  Glycerol / glycerine | -20 stock | 1 L | |  | Drug stores | https://www.drogistplein.nl/gezondheid/vloeistoffen/tendo-glycerine-kamferspiritus/G3_H13_C1455_P733491/?channable=e5101.NzMzNDkx&gclid=CjwKEAiAvs7CBRC24rao6bGCoiASJABaCt5DbczTAaD9dZNVLoCNPqUTIzu_p_oZIowN6uShQJ2ceBoCShHw_wcB | |  |
