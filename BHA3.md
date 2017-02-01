@@ -1,4 +1,5 @@
-Participants of BioHack Academy 3 / BioClub Tokyo 2016.
+Participants of BioHack Academy 3 / BioClub Tokyo 2016. 
+[All BHA3 Participants](http://biohackacademy.github.io/bha3/participants/documentation/)
 
 * [Mayumi Saka](http://pandavsky.github.io)
 * [Naoko Enomoto &amp; Teruya Enomoto](http://teruyanaokoeno.wix.com/mysite)
