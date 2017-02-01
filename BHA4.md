@@ -2,7 +2,9 @@
 
 
 > **Meeting Times**
+
 > Tuesdays 火曜日 14:00 - 20:00
+
 > Sundays 日曜日 14:00 - 18:00
 
 
