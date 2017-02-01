@@ -1,4 +1,4 @@
-_Forked, reformatted from [Microbiology Practical Materials](http://biohackacademy.github.io/bha4/cultivation-media/materials/)_
+_Forked, reformatted from [BHA4 Microbiology Practical Materials](http://biohackacademy.github.io/bha4/cultivation-media/materials/)_
 
 
 |  **Name** | **Amount** | **Supplier** | **DIY** | **日本** |
