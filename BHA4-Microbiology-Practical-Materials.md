@@ -1,7 +1,7 @@
 _Forked from [Microbiology Practical Materials](http://biohackacademy.github.io/bha4/cultivation-media/materials/)_
 
 
-|  **Compound** | **Generic name** | **Recommended Amount** | **Professional Supplier** | **Alternative to be found in shops for** | |  | |  |
+|  **Compound** | **Generic name** | **Recommended Amount** | **Professional Supplier** | **DIY** | |  | |  |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |   | |  | |  | |  | |  | |
 |  Bacteriological Agar | | 0.5 kg | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/a6686?lang=en®ion=NL) | Grocery shop | https://www.amazon.com/Foods-Agar-Powder-Ounce-Bottle/dp/B000MGSJ5A/ref=sr_1_1_s_it?s=hpc&ie=UTF8&qid=1481895370&sr=1-1&keywords=agar+agar | https://www.amazon.com/NOW-Foods-Guar-Powder-Ounces/dp/B0015BWIZS?th=1 | https://www.amazon.com/Foods-Agar-Powder-Ounce-Bottle/dp/B000MGSJ5A/ref=sr_1_1_s_it?s=hpc&ie=UTF8&qid=1481895370&sr=1-1&keywords=agar+agar |
