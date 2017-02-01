@@ -1,15 +1,23 @@
-### BioHack Academy 4
-* [BHA4 @Waag](http://biohackacademy.github.io)
+[BioHack Academy 4 / Waag Main Site](http://biohackacademy.github.io)
 
-### Preparations
-* [Preparations](http://biohackacademy.github.io/bha3/preparations/)
-
-### Make
-* [GitHub.com](https://github.com) Account (and add to table below)
-* [Disqus.com](https://disqus.com) Account
+### Meeting Times
+* Tuesdays 14:00 - 20:00
+* Sundays 14:00 - 18:00
 
 ### Classes
 * [BHA4 Classes](http://biohackacademy.github.io/bha4/classes/)
+
+### [Class 1 - Introduction](http://biohackacademy.github.io/bha4/class/1/)
+
+Homework (until Feb. 6th 2017)
+* Make [GitHub.com] Account (https://github.com) Account (and add to table below)
+* Make [Disqus.com](https://disqus.com) Account
+* Join global [BHA Facebook Group](https://www.facebook.com/groups/biohackacademy/) 
+* Build Sterile Hood (Tuesday || Sunday)
+* Design/Make Test Tube Holder
+* * Suggestions
+
+
 
 ### Organisms
 * [Organisms](http://biohackacademy.github.io/bha4/organisms/)
