@@ -5,12 +5,10 @@ _Forked from [Microbiology Practical Materials](http://biohackacademy.github.io/
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |   | |  | |  | |  | |  | |
 |  Bacteriological Agar | 0.5 kg | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/a6686?lang=en®ion=NL) | 
-
 Grocery shop 
 [1](https://www.amazon.com/Foods-Agar-Powder-Ounce-Bottle/dp/B000MGSJ5A/ref=sr_1_1_s_it?s=hpc&ie=UTF8&qid=1481895370&sr=1-1&keywords=agar+agar)
 [2](https://www.amazon.com/NOW-Foods-Guar-Powder-Ounces/dp/B0015BWIZS?th=1) [3](https://www.amazon.com/Foods-Agar-Powder-Ounce-Bottle/dp/B000MGSJ5A/ref=sr_1_1_s_it?s=hpc&ie=UTF8&qid=1481895370&sr=1-1&keywords=agar+agar)
 |
-
 |  CaCl2, calcium chloride | 1 L | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/c1016?lang=en®ion=NL) | Cheese making | http://www.vanderkooyjubbega.nl/calsium-chloride-1-liter-e-509.html | |  |
 |  CaCO3, Calcium Carbonate | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/honeywell/c6763?lang=en®ion=NL) | Paint pigment | https://www.amazon.com/Calcium-Carbonate-Additive-ORGANIC-content/dp/B00PKLH5D4?th=1 | |  |
 |  Citric Acid | 100 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sial/251275?lang=en®ion=NL) | Dietary supplement | https://www.bol.com/nl/p/tendo-citroenzuur-poeder-800-gr-voedingssupplement/9200000005139341/ | |  |
