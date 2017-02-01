@@ -1,7 +1,7 @@
 _Forked from [Microbiology Practical Materials](http://biohackacademy.github.io/bha4/cultivation-media/materials/)_
 
 
-|  **Compound** | **Generic name** | **Used for** | **Recommended Amount** | **Professional Supplier** |  | **Alternative to be found in shops for** |  |  |  |
+|  **Compound** | **Generic name** | **Used for** | **Recommended Amount** | **Professional Supplier** | **Alternative to be found in shops for** |  |  |  |  |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |   |  |  |  |  |  |  |  |  |  |
 |  Bacteriological Agar |  | Growth Medium | 0.5 kg | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/a6686?lang=en®ion=NL) | Grocery shop | https://www.amazon.com/Foods-Agar-Powder-Ounce-Bottle/dp/B000MGSJ5A/ref=sr_1_1_s_it?s=hpc&ie=UTF8&qid=1481895370&sr=1-1&keywords=agar+agar | https://www.amazon.com/NOW-Foods-Guar-Powder-Ounces/dp/B0015BWIZS?th=1 | https://www.amazon.com/Foods-Agar-Powder-Ounce-Bottle/dp/B000MGSJ5A/ref=sr_1_1_s_it?s=hpc&ie=UTF8&qid=1481895370&sr=1-1&keywords=agar+agar |
@@ -14,7 +14,7 @@ _Forked from [Microbiology Practical Materials](http://biohackacademy.github.io/
 |  KH2PO4 | Potassium dihydrogen phosphate | Growth Medium | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/p0662?lang=en®ion=NL) | Fertilizer | https://www.amazon.com/Monopotassium-Greenway-Biotech-Inc-Hydroponics/dp/B00HCS99YG |  |  |
 |  KNO3 | Potassium Nitrate | Growth Medium | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/221295?lang=en®ion=NL) | Aquarium stores | https://www.amazon.co.uk/Aqua-Essentials-Potassium-Nitrate-500g/dp/B002X6HHOG |  |  |
 |  Lactic acid |  | Growth Medium | 100 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/aldrich/w261114?lang=en®ion=NL) | DIY cosmetics | http://www.drogisterijdelang.nl/productCategory/162 |  |  |
-|  Malt |  | Growth Medium | 500 gr |  |  | DIY brew stores | https://www.brouwmout.NL) |  |  |
+|  Malt |  | Growth Medium | 500 gr |  | DIY brew stores | https://www.brouwmout.NL) |  |  |
 |  MgCl2.5H2O | Magnesium Chloride | Growth Medium | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/m8266?lang=en®ion=NL) | Soap shops | http://www.online-zeepwinkel.nl/a-30063927/overige-grondstoffen/magnesium-chloride-magnesium-zout-farmaceutisch-ogr11/ |  |  |
 |  MgSO4 | Magnesium Sulfite | Growth Medium | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/honeywell/m7506?lang=en®ion=NL) | Epsom salt in soap shops | http://www.online-zeepwinkel.nl/a-16136446/zouten-zuren/epsom-zout-magnesiumsulfaat-bitterzout-farmaceutisch-zou04/ |  |  |
 |  MRS broth |  | Growth Medium | 500 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sial/69966?lang=en®ion=NL) |   |  |  |  |
