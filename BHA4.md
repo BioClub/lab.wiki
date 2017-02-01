@@ -1,7 +1,7 @@
 [BioHack Academy 4 / Waag Main Site](http://biohackacademy.github.io) [BHA4 Classes](http://biohackacademy.github.io/bha4/classes/)
 
 
-> **Meeting Times**
+> **Lab Meeting Times at BioClub Tokyo**
 
 > Tuesdays 火曜日 14:00 - 20:00
 
@@ -15,12 +15,12 @@ Homework _until Feb. 6th 2017_
 * Make [Disqus.com](https://disqus.com) Account
 * Join global [BHA Facebook Group](https://www.facebook.com/groups/biohackacademy/) 
 * Build Sterile Hood (Tuesday || Sunday)
-* Design/Make Test Tube Holder
+* Design/Make Test Tube Rack
   * _Suggestions_
   * What kind of Test Tubes are there? Size? Diameter?
-  * Production Method? 3D Print? Laser Cut? Hand-made?
-  * Materials? Plastic? Metal? Paper? Origami Test Tube holder?
-  * Found objects? Can we re-use existing objects as Test Tube holders?
+  * _Production Method_ 3D Print? Laser Cut? Hand-made?
+  * _Materials_ Plastic? Metal? Paper? Origami Test Tube Rack?
+  * Found objects? Can we re-use existing objects as Test Tube Rack?
 
 
 
