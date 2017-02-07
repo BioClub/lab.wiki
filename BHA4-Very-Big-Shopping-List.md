@@ -73,7 +73,7 @@ _Combine all the parts in one, big list. Update the **Amount** accordingly._
 |32|1|Arduino|[Monotaro](https://www.monotaro.com/g/02359602/),[Akizuki](http://akizukidenshi.com/catalog/g/gM-07385/),[Amazon](http://amzn.asia/hOQyqxl)|12.95|
 |33|2|セメント抵抗|[Monotaro](https://www.monotaro.com/g/02315291), [Akizuki](http://akizukidenshi.com/catalog/g/gR-03719/)|0.64|
 |34|2|ツマミ|[Akizuki](http://akizukidenshi.com/catalog/g/gP-03133)|0.23|
-|35|2|12V 5A 電源|[Monotaro](https://www.monotaro.com/g/00253883/)|38.13|NOT ORDERED YET|
+|35|2|12V 5A 電源|[Monotaro](https://www.monotaro.com/p/3321/0502/), [Akizuki](http://akizukidenshi.com/catalog/g/gM-10663/)|1700|NOT ORDERED YET|
 |36|1|ターミナル|[Akizuki](http://akizukidenshi.com/catalog/g/gC-04364/)|0.6
 |37|1|バナナプラグ付きコード|[Akizuki](http://akizukidenshi.com/catalog/g/gC-05072/)|3.85
 |38|1|アクリル用ノリ|[Amazon](http://amzn.asia/9yvejXB)|
