@@ -9,10 +9,10 @@ _Forked, reformatted from [BHA4 Microbiology Practical Materials](http://biohack
 |  CaCO3, 炭酸カルシウム | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/honeywell/c6763?lang=en®ion=NL) | Paint pigment [1](https://www.amazon.com/Calcium-Carbonate-Additive-ORGANIC-content/dp/B00PKLH5D4?th=1) |[Siyaku](http://www.siyaku.com/uh/Shs.do?now=1486435502612) |
 |  クエン酸 | 100 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sial/251275?lang=en®ion=NL) | Dietary supplement [1](https://www.bol.com/nl/p/tendo-citroenzuur-poeder-800-gr-voedingssupplement/9200000005139341/) |[Siyaku](http://www.siyaku.com/uh/Shs.do?now=1486435420229) |
 |  K2HPO4, リン酸カリウム 二塩基性 | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/p3786?lang=en®ion=NL) | Dietary supplement  [1](https://www.amazon.com/Potassium-Phosphate-Dibasic-Grade-1000g/dp/B00CF28K2G) | |
-|  K2SO4, Potassium Sulphate | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/honeywell/p0772?lang=en®ion=NL) | Dietary supplement  [1](https://www.amazon.com/Potassium-Sulfate-Potash-Organic-Pound/dp/B004JD6MGK) | |
-|  KCl, Potassium Chloride | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/p3911?lang=en®ion=NL) | Dietary supplement  [1](https://www.amazon.com/Foods-Potassium-Chloride-Powder-Ounces/dp/B00028M02Q) | |
+|  K2SO4, 硫酸カリウム | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/honeywell/p0772?lang=en®ion=NL) | Dietary supplement  [1](https://www.amazon.com/Potassium-Sulfate-Potash-Organic-Pound/dp/B004JD6MGK) |[Siyaku](http://www.siyaku.com/uh/Shs.do?now=1486436090896) |
+|  KCl, 塩化カリウム | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/p3911?lang=en®ion=NL) | Dietary supplement  [1](https://www.amazon.com/Foods-Potassium-Chloride-Powder-Ounces/dp/B00028M02Q) |[Siyaku](http://www.siyaku.com/uh/Shs.do?now=1486436243049) |
 |  KH2PO4, Potassium dihydrogen phosphate | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/p0662?lang=en®ion=NL) | Fertilizer  [1](https://www.amazon.com/Monopotassium-Greenway-Biotech-Inc-Hydroponics/dp/B00HCS99YG) | |
-|  KNO3, Potassium Nitrate | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/221295?lang=en®ion=NL) | Aquarium stores [1](https://www.amazon.co.uk/Aqua-Essentials-Potassium-Nitrate-500g/dp/B002X6HHOG) | |
+|  KNO3, 硝酸カリウム  | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/fluka/221295?lang=en®ion=NL) | Aquarium stores [1](https://www.amazon.co.uk/Aqua-Essentials-Potassium-Nitrate-500g/dp/B002X6HHOG) |[Siyaku](http://www.siyaku.com/uh/Shs.do?now=1486435896098) |
 |  Lactic acid | 100 mL | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/aldrich/w261114?lang=en®ion=NL) | DIY cosmetics [1](http://www.drogisterijdelang.nl/productCategory/162) | |
 |  Malt | 500 gr | | DIY brew stores [1](https://www.brouwmout.NL) | |
 |  MgCl2.5H2O, Magnesium Chloride | 100 gr | [SigmaAldrich](http://www.sigmaaldrich.com/catalog/product/sigma/m8266?lang=en®ion=NL) | Soap shops  [1](http://www.online-zeepwinkel.nl/a-30063927/overige-grondstoffen/magnesium-chloride-magnesium-zout-farmaceutisch-ogr11/) | |
@@ -54,7 +54,7 @@ Online retailers
 | Name         | Description           |
 | ------------- |-------------|
 | [Monotaro](https://www.monotaro.com) | Online shop for anything you can imagine |
-|[Amazon (Lab ware)](http://www.amazon.co.jp/gp/search/ref=sr_hi_2?rh=n%3A3445393051%2Cn%3A%213445394051%2Cn%3A3037451051&ie=UTF8&qid=1458176355) |Don't use until absolutely necessary, they now charge shipping fees for orders less than ￥2000|
+|[Amazon (Lab ware)](http://www.amazon.co.jp/gp/search/ref=sr_hi_2?rh=n%3A3445393051%2Cn%3A%213445394051%2Cn%3A3037451051&ie=UTF8&qid=1458176355) |Sota has a prime account, please ask me.|
 
 Electronics Shops in Akihabara:
 
