@@ -38,3 +38,4 @@ Alvin Cheung | Alvin Cheung | [alvn](https://github.com/alvn) | None
 内藤　海 | Naito Kai | [Kai](https://github.com/KaiNaito) | [BHA4 Kai Naito](BHA4-Kai-Naito)
 花形　槙 | Shin Hanagata | [noseshape](https://github.com/noseshape) | [BHA4 Shin Hanagata](BHA4-Shin-Hanagata)
 フルヤ知華 | Tomoka Furuya | [TOMOKAFURUYA](https://github.com/TOMOKAFURUYA) | [BHA4 Shin Hanagata](BHA4-Shin-Hanagata)
+博生　小峰 | HIROO KOMINE | [Ayur-Hacker](https://github.com/Ayur-Hacker) | 
