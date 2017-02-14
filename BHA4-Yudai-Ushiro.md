@@ -1,1 +1,1 @@
-Hello world!
+Nice to meet you! I search for formation factors of fragile nucleosome and try to reconstruct it in vitro at Kurumizaka laboratory in Waseda university. I would like to make strange stuff by using software, hardware, biology method through BHA4 !
