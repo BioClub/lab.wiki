@@ -5,7 +5,7 @@ Online retailers
 | Name         | Description           |
 | ------------- |-------------|
 | [Monotaro](https://www.monotaro.com) | Online shop for anything you can imagine |
-|[Amazon (Lab ware)](http://www.amazon.co.jp/gp/search/ref=sr_hi_2?rh=n%3A3445393051%2Cn%3A%213445394051%2Cn%3A3037451051&ie=UTF8&qid=1458176355) |Don't use until absolutely necessary, they now charge shipping fees for orders less than ￥2000|
+|[Amazon (Lab ware)](http://www.amazon.co.jp/gp/search/ref=sr_hi_2?rh=n%3A3445393051%2Cn%3A%213445394051%2Cn%3A3037451051&ie=UTF8&qid=1458176355) |Don't use until absolutely necessary, they now charge shipping fees for orders less than ￥2000 (Sota has prime access)|
 
 Electronics Shops in Akihabara:
 
