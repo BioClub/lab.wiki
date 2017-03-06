@@ -2,9 +2,9 @@ Sayaka SHIMADA
 
 title: Bio Hanabi
 
-~Hello, I’m Sayaka Shimada, I’m sorry I can not participate in the presentation today because of business trip so that I made a video to explain my project idea.
-Hello, I’m Sayaka Shimada, I’m sorry I can not participate in the presentation today because of business trip so that I made a video to explain my project idea.
-(こんにちは、島田清夏です。今回、出張中にてプレゼンテーションに参加できず、ビデオで参加します。）~
+~Hello, I’m Sayaka Shimada, I’m sorry I can not participate in the presentation today because of business trip so that I made a video to explain my project idea.~
+~Hello, I’m Sayaka Shimada, I’m sorry I can not participate in the presentation today because of business trip so that I made a video to explain my project idea.~
+~(こんにちは、島田清夏です。今回、出張中にてプレゼンテーションに参加できず、ビデオで参加します。~
 
 I would like to introduce myself before expression of my project.
 (まず自分のプロジェクトの説明の前に自己紹介させてください）
