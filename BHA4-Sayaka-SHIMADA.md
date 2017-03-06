@@ -2,7 +2,7 @@ Sayaka SHIMADA
 
 title: Bio Hanabi
 
-_Hello, I’m Sayaka Shimada, I’m sorry I can not participate in the presentation today because of business trip so that I made a video to explain my project idea._
+~~_Hello, I’m Sayaka Shimada, I’m sorry I can not participate in the presentation today because of business trip so that I made a video to explain my project idea._~~
 _(こんにちは、島田清夏です。今回、出張中にてプレゼンテーションに参加できず、ビデオで参加します_
 
 _I would like to introduce myself before expression of my project._
