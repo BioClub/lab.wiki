@@ -2,14 +2,13 @@ Sayaka SHIMADA
 
 title: Bio Hanabi
 
-~Hello~, I’m Sayaka Shimada, I’m sorry I can not participate in the presentation today because of business trip so that I made a video to explain my project idea.~
-~Hello, I’m Sayaka Shimada, I’m sorry I can not participate in the presentation today because of business trip so that I made a video to explain my project idea.~
-~(こんにちは、島田清夏です。今回、出張中にてプレゼンテーションに参加できず、ビデオで参加します。~
+_Hello, I’m Sayaka Shimada, I’m sorry I can not participate in the presentation today because of business trip so that I made a video to explain my project idea._
+_(こんにちは、島田清夏です。今回、出張中にてプレゼンテーションに参加できず、ビデオで参加します_
 
-I would like to introduce myself before expression of my project.
-(まず自分のプロジェクトの説明の前に自己紹介させてください）
+_I would like to introduce myself before expression of my project._
+_(まず自分のプロジェクトの説明の前に自己紹介させてください）_
 
-Hello, I’m Sayaka Shimada and I’m a fireworks show designer and also a graduate student of university of the art. 
+**Hello, I’m Sayaka Shimada and I’m a fireworks show designer** and also a graduate student of university of the art. 
 Usually I design fireworks show by synchronized with music and sometime make any artworks using by fireworks.
 (私は、花火ショーデザイナーであり、美大の大学院の生徒でもあります。普段は音楽とシンクロさせて花火ショーを制作したり、花火を使ったアートワークを
 制作しています。）
