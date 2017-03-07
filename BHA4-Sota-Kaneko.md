@@ -1,3 +1,3 @@
 [Hello!](https://sotakan.com)    
-[My wedbsite!](https://sotakan.com/hello.html)
+[My website!](https://sotakan.com/hello.html)
 
