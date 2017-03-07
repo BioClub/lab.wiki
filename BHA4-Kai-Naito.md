@@ -33,7 +33,7 @@ You can set your bio-sphere mode "aggressive" neither "passive", according to yo
 You can also know the bio environment around you by monitoring your own bio-sphere, since your bio-sphere will be affected by other bio-spheres near you.
 You can use aggressive mode to harass someone you hate, or send a cue to the girl or the guy you would like to date.
 
-###What I need to think/research about now
+###What I need to do/think about now
 * Decide target social group.
 * Do a research on what kind of microorganisms out there and how they affect our life.
 * __PROTOTYPE!__
