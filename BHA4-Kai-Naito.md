@@ -3,7 +3,7 @@ This is my personal page
 
 ##My Personal Project
 
-###is designing an "interface" to create new type of human behavior, a pattern of behavior, by making us able to interact with microbes.
+###is designing an "interface" to create new type of human behavior or a pattern of behavior, by making us able to see and interact with microbes.
 
 ###What is interface?
 Two aspects:
