@@ -28,7 +28,7 @@ problem
 
 ####Bio sphere
 Totally new type of communication channel
-![Bio sphere](https://goo.gl/photos/L9ztSumNN1jCrhVQ7)
+![Bio sphere](https://pbs.twimg.com/media/C6TjCqQUYAAvU2U.jpg:large)
 You can set your bio-sphere mode "aggressive" neither "passive", according to your mood and certain communication aim.
 You can also know the bio environment around you by monitoring your own bio-sphere, since your bio-sphere will be affected by other bio-spheres near you.
 You can use aggressive mode to harass someone you hate, or send a cue to the girl or the guy you would like to date.
