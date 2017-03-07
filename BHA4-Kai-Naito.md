@@ -36,6 +36,7 @@ You can use aggressive mode to harass someone you hate, or send a cue to the gir
 ###What I need to think/research about now
 * Decide target social group.
 * Do a research on what kind of microorganisms out there and how they affect our life.
+* __PROTOTYPE!__
 
 ###Conclusion
 Make a mobile app UI to visualize and interact with microbes surrounding us, and grow new mental model with in the target users. Be like an avators!
