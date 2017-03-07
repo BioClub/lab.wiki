@@ -26,8 +26,7 @@ People decide whether to wear masks and drink pill by watching the the pollen fo
 problem
  it's not interactive
 
-####Bio sphere
-Totally new type of communication channel
+####Making new communication channel using Biome
 ![Bio sphere](https://pbs.twimg.com/media/C6TjCqQUYAAvU2U.jpg:large)
 You can set your bio-sphere mode "aggressive" neither "passive", according to your mood and certain communication aim.
 You can also know the bio environment around you by monitoring your own bio-sphere, since your bio-sphere will be affected by other bio-spheres near you.
