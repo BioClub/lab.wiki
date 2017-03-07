@@ -31,7 +31,6 @@ Homework _until Feb. 6th 2017_
 金子颯汰|Sota Kaneko|[sotakaneko0808](https://github.com/sotakaneko0808)|[▆▇ whee ▇▆](BHA4-Sota-Kaneko)  [◔](https://www.sotakan.com) [Don't click Rick Roll](https://sotakan.com/hello)|Incubator
 後　雄大|Yudai Ushiro|[behindkun](https://github.com/behindkun)|None
 大田　章雄|Akio Ohta|[Drunkar](https://github.com/Drunkar)|[BHA4 Akio Ohta](BHA4-Akio-Ohta) <br> [folding_test_tube_rack (homework) ](https://github.com/Drunkar/folding_test_tube_rack)| Spectrometer & Webcam Spectrometer
-丹原　成子|Seiko Tambara|[poyanf](https://github.com/poyanf)|[BHA4 Seiko Tambara](BHA4-Seiko-Tambara)
 島田　清夏|Sayaka Shimada|[SayakaS](https://github.com/SayakaS)| [BHA4 Sayaka SHIMADA](BHA4-Sayaka-SHIMADA)
 斎藤　夏美 | Natsumi Saito | [nachara723](https://github.com/nachara723) | None
 Alvin Cheung | Alvin Cheung | [alvn](https://github.com/alvn) | [alvn.co](alvn.co) | Stirrer 
