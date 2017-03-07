@@ -1,7 +1,66 @@
-I'm glad to join BHA4. I have no biological background since I'm an engineer, but I'm looking forward to learning exciting bio-hacking methods!
+# Who am I?
 
-# personal project
+- Software engineer working on an internet advertising company.
+- Like Python, and use also C++, JavaScript, OpenSCAD.
+- [https://github.com/Drunkar](https://github.com/Drunkar)
 
-## My interest
 
-* 
+# projects
+
+## 1. Folding test tube rack (homework)
+
+<img src="https://github.com/Drunkar/folding_test_tube_rack/raw/images/main.jpg?raw=true" width="500px">
+
+- Test tube rack which can be made by folding it like origami from an a4 size clear file folder.
+- [https://github.com/Drunkar/folding_test_tube_rack](https://github.com/Drunkar/folding_test_tube_rack)
+
+## 2. the personal project
+
+As my personal project, I'd like to map a natural phenomenon to microorganisms.
+The phenomenon called as "Sakura Zensen" in Japanese.
+This is a weather term. In English, it seems to be called "Cherry blossom front".
+
+### Sakura Zensen (Cherry blossom front)
+
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/wiki_sakura_zensen.png?raw=true" width="700px">
+ 
+Many cherry trees are planted in Japan, but actually most of them are clones.
+So, with specific conditions such as high temperature, they all bloom at once.
+
+
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/sakura_zensen.png?raw=true" width="700px">
+ 
+In Japan, it gradually warms from the south, so the cherry blossoms bloom little by little from the south.
+It looks like a front line. This is why it's called Cherry Blossom Front.
+
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/hanami_history.png?raw=true" width="700px">
+
+When cherry blossoms bloom, Japanese people feel that "Spring has come".
+Sakura Zensen shows us the data "the arrival of spring" which is usually difficult to quantify.
+
+
+### What I want to do
+
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/atom_bit_01.png?raw=true" width="500px">
+
+Sakura Zensen is a data. It converted from a real world. In other words, atom to bit.
+It is definitely biosensing.
+
+
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/atom_bit_03.png?raw=true" width="500px">
+
+In my project, I will return this data to the world of atom again. But it's not to the macro world, to the micro world.
+
+
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/cultivation.png?raw=true" width="700px">
+
+I will cultivate microorganisms in a medium in the shape of Japan.
+Breeding areas are limited to the shape where cherry blossoms have been already in bloom.
+The area where spring does not come yet will be sterilized. I am planning to use ultrasonic waves or ultraviolet rays for sterilization.
+
+
+### Issues I have to consider now
+
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/issues.png?raw=true" width="700px">
+
+
