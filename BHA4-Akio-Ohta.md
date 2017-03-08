@@ -16,6 +16,8 @@
 
 ## 2. the personal project
 
+mid-term presentation: [https://youtu.be/lHk0ZrmN1bQ](https://youtu.be/lHk0ZrmN1bQ)
+
 As my personal project, I'd like to map a natural phenomenon to microorganisms.
 The phenomenon called as "Sakura Zensen" in Japanese.
 This is a weather term. In English, it seems to be called "Cherry blossom front".
