@@ -14,7 +14,7 @@
 * [BioClub Website](http://bioclub.org)
 
 ### Current Projects
-* [BioHack Academy 4](http://biohackacademy.github.io/bha4/)
+* [BioHack Academy 4](https://biohackacademy.github.io/bha4/classes/)
 
 
 ### Past Projects
