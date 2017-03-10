@@ -1,5 +1,3 @@
-[BioClub Wiki](https://github.com/BioClub/lab/wiki)
-
 [BioClub Wiki / BHA4 ](https://github.com/BioClub/lab/wiki/bha4)
 
 [Lab Equipment](Lab Equipment)
