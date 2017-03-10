@@ -14,6 +14,11 @@ Electronics Shops in Akihabara:
 |[Akizukidenshi](http://akizukidenshi.com/catalog/default.aspx)| Has most of the parts necessary for BHA|
 | [Sengoku Densyo](https://www.sengoku.co.jp/) |They have lots of useful kits |
 | [Marutsu Parts](http://www.marutsu.co.jp/?gclid=CjwKEAjwq6m3BRCP7IfMq6Oo9gESJACRc0bNw2tzROYDYla6H3wuxtVXlAZBzYzKz85WZLoB9TXr3BoCMp7w_wcB) |They also have online webpage|
+| [Aitendo](http://www.aitendo.com/) |Many pcbs and modules from China.|
+| [Oyaide](http://oyaide.com/catalog/) |Wire shop for from hobbyist to Professional.|
+| [Nishikawa](http://nishikawa.or.tv/) |Screw shop for from hobbyist to Professional. They don't have web shop.|
+| [LED Pikari Kan](http://www.akiba-led.jp/) |Many LEDs.|
+| [LED PARADISE](http://www.led-paradise.com/) |They have many parts related to lighting.|
 | [Assemblage](http://assemblage.tokyo/) |Fabrication space. just ask the owner, he tells you everything|
 
 
