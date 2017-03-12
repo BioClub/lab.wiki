@@ -15,7 +15,7 @@ Sundays 日曜日 14:00 - 18:00
 ### Checklist
 
 Todo | Akio | Alvin | Hiroo | Kai | Natsumi | Sayaka | Shin | Tomoka | Yudai
------------- | ------------- | ------------- | ------------- | ------------- | ------------ | ------------- | ------------- | ------------- | -------------
+--- | --- | --- | --- | --- |--- | --- | --- | --- | ---
 Design, make and share test tube rack (Week 1) | [folding_test_tube_rack](https://github.com/Drunkar/folding_test_tube_rack) | | | | | | | |
 Present personal project ideas (Week 6) | [Slides](https://github.com/BioClub/lab/blob/master/BHA4/Mid-term%20Presentations/biohackacademy4_midterm_ohta_20170307.pdf)| | | | | | | |
 Design, make and share device (At least one) | | | | | | | | |
