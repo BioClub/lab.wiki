@@ -21,7 +21,7 @@ Alvin | | | | |
 Hiroo | | | | |
 Kai | | | | |
 Natsumi | | | | |
-Sayaka | | | | |
+Sayaka | |[Video](lab/BHA4/Mid-term Presentations/SayakaShimadaMidPresentation.md) | | |
 Shin | | | | |
 Tomoka | | | | |
 Yudai | | | | | 
