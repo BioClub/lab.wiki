@@ -1,27 +1,16 @@
-[BioHack Academy 4 / Waag Main Site](http://biohackacademy.github.io) [BHA4 Classes](http://biohackacademy.github.io/bha4/classes/)
+#[BioHack Academy / Waag Main Site](http://biohackacademy.github.io) 
+##[BHA4 Classes](http://biohackacademy.github.io/bha4/classes/)
 
 ```
 Lab Meeting Times at BioClub Tokyo
 Tuesdays 火曜日 14:00 - 20:00
 Sundays 日曜日 14:00 - 18:00
 ```
-
-### [Class 1 - Introduction](http://biohackacademy.github.io/bha4/class/1/)
-
-Homework _until Feb. 6th 2017_
-* Make [GitHub.com] Account (https://github.com) Account (and add to table below)
-* Make [Disqus.com](https://disqus.com) Account
-* Join global [BHA Facebook Group](https://www.facebook.com/groups/biohackacademy/) 
-* Build Sterile Hood (Tuesday || Sunday)
-* Design/Make Test Tube Rack
-  * _Suggestions_
-  * What kind of Test Tubes are there? Size? Diameter?
-  * _Production Method_ 3D Print? Laser Cut? Hand-made?
-  * _Materials_ Plastic? Metal? Paper? Origami Test Tube Rack?
-  * Found objects? Can we re-use existing objects as Test Tube Rack?
-
-   
-
+### Schedule
+* 3/7 (Tue) [Midterm presentations](https://vimeo.com/207311186)
+* 3/14 (Tue) Peer 2 Peer reviewing <- **Update personal sites by then**
+* 4/4 (Tue) Graudation show!
+* Exhibition of personal projects (From June onwards) Maybe at Maker Faire Tokyo 8/5 (Sat), 8/6 (Sun)? Details TBA
 
 ### Participant Information
 
@@ -38,3 +27,17 @@ Alvin Cheung | Alvin Cheung | [alvn](https://github.com/alvn) | [alvn.co](alvn.c
 花形　槙 | Shin Hanagata | [noseshape](https://github.com/noseshape) | [BHA4 Shin Hanagata](BHA4-Shin-Hanagata)| Webcam Microscope, Incubator 
 フルヤ知華 | Tomoka Furuya | [TOMOKAFURUYA](https://github.com/TOMOKAFURUYA) | [BHA4 Tomoka Furuya](BHA4-Tomoka-Furuya)
 博生　小峰 | HIROO KOMINE | [Ayur-Hacker](https://github.com/Ayur-Hacker) | [BHA4 HIROO] (https://github.com/BioClub/lab/wiki/BHA4-HIROO-中二病PROJECT)
+
+### [Class 1 - Introduction](http://biohackacademy.github.io/bha4/class/1/)
+
+Homework _until Feb. 6th 2017_
+* Make [GitHub.com] Account (https://github.com) Account (and add to table below)
+* Make [Disqus.com](https://disqus.com) Account
+* Join global [BHA Facebook Group](https://www.facebook.com/groups/biohackacademy/) 
+* Build Sterile Hood (Tuesday || Sunday)
+* Design/Make Test Tube Rack
+  * _Suggestions_
+  * What kind of Test Tubes are there? Size? Diameter?
+  * _Production Method_ 3D Print? Laser Cut? Hand-made?
+  * _Materials_ Plastic? Metal? Paper? Origami Test Tube Rack?
+  * Found objects? Can we re-use existing objects as Test Tube Rack?
