@@ -7,7 +7,8 @@ Tuesdays 火曜日 14:00 - 20:00
 Sundays 日曜日 14:00 - 18:00
 ```
 ### Schedule
-* 3/7 (Tue) [Midterm presentations](https://vimeo.com/207311186)
+* 3/7 (Tue) [Midterm presentations](https://vimeo.com/207311186) <- **Upload slides [here](https://github.com/BioClub/lab/tree/master/BHA4/Mid-term%20Presentations)**
+* 3/12 (Sun) [How to make nutrient agar and grow samples](https://github.com/BioClub/lab/blob/master/BHA4/nutrient_agar_170312.md)
 * 3/14 (Tue) Peer 2 Peer reviewing <- **Update personal sites by then**
 * 4/4 (Tue) Graudation show!
 * Exhibition of personal projects (From June onwards) Maybe at Maker Faire Tokyo 8/5 (Sat), 8/6 (Sun)? Details TBA
