@@ -1,5 +1,5 @@
-#[BioHack Academy / Waag Main Site](http://biohackacademy.github.io) 
-##[BHA4 Classes](http://biohackacademy.github.io/bha4/classes/)
+# [BioHack Academy / Waag Main Site](http://biohackacademy.github.io) 
+## [BHA4 Classes](http://biohackacademy.github.io/bha4/classes/)
 
 ```
 Lab Meeting Times at BioClub Tokyo
@@ -15,14 +15,14 @@ Sundays 日曜日 14:00 - 18:00
 
 ### Checklist
 
- | Design, make and share test tube rack (Week 1) | Present personal project ideas (Week 6) | Design, make and share device (At least one) | Document personal project on personal site | Present personal project (Week 10)
+Participants | Design, make and share test tube rack (Week 1) | Present personal project ideas (Week 6) | Design, make and share device (At least one) | Document personal project on personal site | Present personal project (Week 10)
 --- | --- | --- | --- | --- | ---
 Akio | [Folding test tube rack](https://github.com/Drunkar/folding_test_tube_rack) | [Slides](https://github.com/BioClub/lab/blob/master/BHA4/Mid-term%20Presentations/biohackacademy4_midterm_ohta_20170307.pdf)| 
 Alvin | | | | | 
 Hiroo | | | | |
 Kai | | | | |
 Natsumi | | | | |
-Sayaka | |[Video](lab/BHA4/Mid-term Presentations/SayakaShimadaMidPresentation.md) | | |
+Sayaka | |[Video](https://github.com/BioClub/lab/blob/master/BHA4/Mid-term%20Presentations/SayakaShimadaMidPresentation.md) | | |
 Shin | | | | |
 Tomoka | | | | |
 Yudai | | | | | 
