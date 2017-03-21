@@ -3,9 +3,9 @@ I am studying interaction design at Yasuaki Kakehi Lab in SFC, Keio Univ, and<br
 [My portfolio](http://hana-folio.tumblr.com)
 
 # My Project: Bio-Rhythm Clock
-人間以外の生き物にも、リズムがあり、当然ながら人間とは異なる時間感覚を持って生きています。<br>
-もちろん、私が今育てている、ブラインシュリンプと粘菌にもリズムがあります。<br>
-そこで、そうした生き物の生み出すノイズを含むリズムや生理現象のペースを用いて、**生命的な気まぐれさを持った時計**を制作します。<br>
+人間以外の生き物にも、リズムがあり、当然ながら人間とは異なる時間感覚を持って生きている。<br>
+もちろん、私が今育てている、ブラインシュリンプと粘菌にもリズムがある。<br>
+そこで、そうした生き物の生み出すノイズを含むリズムや生理現象のペースを用いて、<br>**生命的な気まぐれさを持った時計**を制作する。<br>
 <br>
 All living things have their own rhythms.
 They are different from human being’s.<br>
@@ -32,3 +32,21 @@ So, using them, I will make **a capricious clock including living noises**.<br>
 <br>
 ->気まぐれ時計の出来上がり!<br>
 ->Finish to make a capricious clock! 
+
+## Plan B; brine shrimp(こっちはやらないかも)
+![brine shrimp clock](https://lh3.googleusercontent.com/9OsOkvd55EtgcfsHnjeuF1JkyKZJDXZgidgflznRupUP691GWxd5tf6mVkMZy4NBy-6gyCKgzbH-NnOZDUd6JriI09gQeyVrzNcfErs59W8nzTsCXcFp-keKuaBFu6zvhEheCQqkCt1-BWWse2KSTVBe6Bd-kOV43i862Iz0J6XZF8HVd4Z1Pb9h5ko50oXivoVlALoG6mcYa0bWttRzB24QJYJvYlpND7wOhMRtp7IHNR9kSLIKOIkUCHpaLMRWoOP-VkeLs3IWlBDnZ-hrVdVe513_5O9mxGa686W8BxPi7NSuAHY2_j4BWSU8ltqa6eEkPhvnBz02gAg4LG9WcP3OnL-m3I18s52Sl2da2-W9OpVhpBMVmFt9ELBhuaOF5PFRhJXP8i5FseQ6l-5HxSLvjAOdO28uC_IB8rjREYpmyJI3kTQhgzrU-6infaG911JiVfMeqXT3kqimaB94A7QlSQzcqdoO4HxMRyPb0XQYfEt9TLFxHqFmal25fK7P5HoBiK35lUOl8g6e6LBl-WBWE2_QP0Ml9wjJIPAqzyfanj32ZCNcWjxDqJCM_z4Ggw7LkulzMqyKXSRuxRLTJMzJs3VLAhqjZ2s4F6bkJm4H336p=w377-h403-no)
+
+# Usage & Application
+(基本的にplanAについて書く)<br>
+この時計をもとに暮らしてみると、粘菌に基づいたペースで生活を送ることになる。<br>
+粘菌の気まぐれで、1時間や、1日が伸び縮みする。元気がなければゆっくり進み、お腹が空けばすぐに時間が経つだろう。<br>
+粘菌ベイスドライフ。<br>
+<br>
+他には、オートミールに粘菌が到達した時に自分も食事する生活を送ってみる。１オートミールあたり200カロリーなどと決めて、食事をして、食べたら、次のオートミールをおく。これで、粘菌の食事とあなたの食事のバイオリズムがリンクした生活の出来上がり。<br>
+この生活を送ったら何を感じるだろうか。
+<br><br>
+他にはどんな使い方があるだろうか？<br>
+みんなと議論したいです！
+<br><br>
+(Basically, I write about Plan A)<br>
+If you live with this clock, your daily life will be based on slime mold.<br>
