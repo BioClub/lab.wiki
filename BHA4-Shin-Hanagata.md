@@ -26,7 +26,7 @@ So, using them, I will make **a capricious clock including living noises**.<br>
 ![slime mold ver](https://lh3.googleusercontent.com/vnDmeoe5rozoQgkgfONpozXgHE5Kt4Z6W5-VgbYr0y7vs9yFeh6c2XX-sFCJkfR-lfYWMxcfXSmAV08-gNMVrAgi6-6aUXU_5rJDUcj1kujUrRuSs5bz48ztecyWA9EaIkmyHUE-MQH7q5f_40V8P5KsW45zSH1B2NCiIPENEVMRS_237CRbMrKB-6NZuMcAE2B1BKrv4CFxwyq-SQ3EtwWT4V8UHM9iKiG0-n4_0sejOxFdu_bgTJwfS8_B0ddQfY-RiEBlur-AZApJEm5lO5auYD6m0PeuJBf4V-7z4m_CydaVxCNASBZzCRJ89V7bdTCCcDi57_ohvf6hGj9dSrTOD0GKBwiCe0wq1Fi69A9wJicGkWJR-rPNoFyj0RnyXEoOL7I3C5EKG8ybRCeQ8n1CQ9ADsWZuJGl0U1X25_TAWH1fJWkln2Rban3rQlr-Onb6Anz4d9hUGUDzDLGD3n47UOY1qnl-5aafmMBDeyDqTU8xEKx1WLqD6kkmOAOoP1YpXYw1U_eSIix8pdKnMb3OctYLSsVOgisZF-E3llLi75aMoi7i_rYBUyedUQr10O365iXBlzbU1WSkrepm61OQYnlXls8THs3sHt4Di29G3QMV-IQH=w966-h504-no)<br>
 ### What it is/ How to make
 1. 粘菌の移動速度:1cm/hを踏まえて、円周を24cmにしたドーナツ型培地に粘菌を放つ。<br>According to the moving speed of slime mold: 1cm/h, make doughnut shaped agar whose circumference is 24cm.
-1. 任意の地点にオートミールを配置し、粘菌を動かす。<br>Put peaces of oatmeal at optional points.
+1. 任意の地点にオートミールを配置し、粘菌を動かす。<br>Put peaces of oatmeal at optional points, and make the slime mold move.
 1. 粘菌の動きを背後のwebcamで捉え、円周上のどの地点まで到達したかをOpenCvで認識する。<br>Set webcam behind the agar, and capture what proportion of the circle is the point that slime mold reaches with image recognition(openframeworks/openCv).
 1. 円周を24時間と捉え、到達地点の円周に対する割合×24時間として、表示する時刻を決定する。<br>Regarding 24cm circumference as 24 hours, Decide the time as above propotion × 24 hours.
 <br>
