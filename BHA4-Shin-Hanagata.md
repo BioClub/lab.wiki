@@ -39,19 +39,19 @@ So, using them, I will make **a capricious clock including living noises**.<br>
 # Usage & Application
 (基本的にplanAについて書く)<br>
 この時計をもとに暮らしてみると、粘菌に基づいたペースで生活を送ることになる。<br>
-粘菌の気まぐれで、1時間や、1日が伸び縮みする。元気がなければゆっくり進み、お腹が空けばすぐに時間が経つだろう。<br>
+**粘菌の気まぐれで、1時間や、1日が伸び縮みする。**元気がなければゆっくり進み、お腹が空けばすぐに時間が経つだろう。<br>
 粘菌ベイスドライフ。<br>
 <br>
 オートミールに粘菌が到達した時に自分も食事する生活を送ってみるのも良いかもしれない。１オートミールあたり200カロリーなどと決めて、食事をして、食べたら、次のオートミールをおく。これで、粘菌の食事とあなたの食事のバイオリズムがリンクした生活の出来上がり。<br>
 この生活を送ったら何を感じるだろうか。<br>
 <br>
-他にはどんな使い方があるだろうか？<br>
-みんなと議論したいです！<br>
+**他にはどんな使い方があるだろうか？<br>**
+**みんなと議論したいです！<br>**
 <br>
 <br>
 (Basically, I write about Plan A)<br>
 If you live with this clock, your daily life will be based on the slime mold.<br>
-Caprice of the slime mold causes that hour/day spread/shrink.<br>
+**Caprice of the slime mold causes that hour/day spread/shrink.**<br>
 If they are not fine, time will go slowly, and if they are hungry, time will go fast.<br>
 That is Slime mold Based Life!<br>
 <br>
@@ -60,5 +60,5 @@ For example, you decide 200kcal per 1 peace of oatmeal, and you put a next peace
 So, you finished to make the life linked your meal with slime mold link!<br>
 What do you feel while/after such life?<br>
 <br>
-Anything else, What way to use is there?<br>
-I wanna discuss with everyone!<br>
+**Anything else, What way to use is there?<br>**
+**I wanna discuss with everyone!<br>**
