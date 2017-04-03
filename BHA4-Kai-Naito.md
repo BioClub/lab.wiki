@@ -1,6 +1,8 @@
 Hello everyone!
 This is my personal page
+
 ##My Final Presentation
+
 ###Material List
 - H-VFF 0.3(erectric cable) 2m: 215yen (小柳出電気商会)
 - Erectric plug(one for ceiling, one for the plug): 259yen（九州電気）
