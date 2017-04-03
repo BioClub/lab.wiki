@@ -1,6 +1,14 @@
 Hello everyone!
 This is my personal page
+##My Final Presentation
+###Material List
+- H-VFF 0.3(erectric cable) 2m: 215yen (小柳出電気商会)
+- Erectric plug(one for ceiling, one for the plug): 259yen（九州電気）
+- Bipolar stepping motor 17PM-K044-A: 700yen (秋月電子)
+- DRV8835 motor module: 300yen (秋月電子)
+- 
 
+<hr>
 ##My Personal Project
 
 ###is designing an "interface" to create new type of human behavior or a pattern of behavior, by making us able to see and interact with microbes.
