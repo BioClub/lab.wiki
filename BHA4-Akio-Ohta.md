@@ -98,6 +98,14 @@ The area where spring does not come yet will be sterilized. I am planning to use
 
 video: https://youtu.be/SKyFr61yzyg
 
+- Ultrasonic wave:
+  - Buy and build a parametric speaker kit ( https://www.google.co.jp/webhp?sourceid=chrome-instant&rlz=1C5CHFA_enJP700JP700&ion=1&espv=2&ie=UTF-8#q=%E3%83%91%E3%83%A9%E3%83%A1%E3%83%88%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%E3%82%AD%E3%83%83%E3%83%88&* ).
+  - Play white noise sound file from raspberry pi with pygame package.
+
+- Ultraviolet:
+  - Connect 3.3v out and GND of arduino to Ultraviolet LEDs ( http://akizukidenshi.com/catalog/g/gI-04775/ )
+
+
 weapon|organism|cultivation|attack|results
 :--|:--|:--|:--|:--
 Ultrasonic wave|bacteria|5 days|3 days|agar melted
