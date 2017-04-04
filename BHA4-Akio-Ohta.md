@@ -132,6 +132,6 @@ Cherry blossoms are starting to bloom... (04 Apr 2017)
 
 I built BHA Webcam Spectrometer( https://github.com/BioHackAcademy/BHA_Webcam_Spectrophotometer ) and run web app with docker on AWS ec2.
 
-However, he has not have his turn yet in my project. ;)
+However, he has not have his turn yet in my project. :-(
 
 <img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/webcamspectrometer.jpg?raw=true" width="700px">
