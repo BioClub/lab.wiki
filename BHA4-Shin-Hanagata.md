@@ -1,8 +1,11 @@
-# Who am I
+# Bio Hack Academy 4 - Shin Hanagata
+
+
+## Who am I
 I am studying interaction design at Yasuaki Kakehi Lab in SFC, Keio Univ, and<br> sometimes making artworks using programming/engineering & bio-phenomena.<br> Also, I sometimes paint with oil colors.<br>
 [My portfolio](http://hana-folio.tumblr.com)
 
-# My Project: Bio-Rhythm Clock
+# My Project: Capricious Clock
 人間以外の生き物にも、リズムがあり、当然ながら人間とは異なる時間感覚を持って生きている。<br>
 もちろん、私が今育てている、ブラインシュリンプと粘菌にもリズムがある。<br>
 そこで、そうした生き物の生み出すノイズを含むリズムや生理現象のペースを用いて、<br>**生命的な気まぐれさを持った時計**を制作する。<br>
@@ -13,8 +16,8 @@ My pets; brine shrimps and slime mold have also rhythms.<br>
 So, using them, I will make **a capricious clock including living noises**.<br>
 
 
-![brine shrimp(IMAGE)](https://image.space.rakuten.co.jp/lg01/03/0000076403/14/img71733d2cvf9leo.jpeg)
-![slime mold](http://rr.img.naver.jp/mig?src=http%3A%2F%2Fnews.mynavi.jp%2Fcolumn%2Fsugaku_recipe%2F035%2Findex.iapp.jpg&twidth=300&theight=300&qlt=80&res_format=jpg&op=r)<br><br>
+![brine shrimp(IMAGE)](img/shrimp.jpeg)
+![slime mold](img/slime.jpeg)<br><br>
 [brine shrimps mixing color liquid(MOVIE)](https://www.instagram.com/p/BQe6pyQB38N/?taken-by=hngt_a)<br>
 <br>
 
@@ -23,8 +26,8 @@ So, using them, I will make **a capricious clock including living noises**.<br>
 
 
 ## Plan A; slime mold<br>
-![slime mold ver](https://lh3.googleusercontent.com/vnDmeoe5rozoQgkgfONpozXgHE5Kt4Z6W5-VgbYr0y7vs9yFeh6c2XX-sFCJkfR-lfYWMxcfXSmAV08-gNMVrAgi6-6aUXU_5rJDUcj1kujUrRuSs5bz48ztecyWA9EaIkmyHUE-MQH7q5f_40V8P5KsW45zSH1B2NCiIPENEVMRS_237CRbMrKB-6NZuMcAE2B1BKrv4CFxwyq-SQ3EtwWT4V8UHM9iKiG0-n4_0sejOxFdu_bgTJwfS8_B0ddQfY-RiEBlur-AZApJEm5lO5auYD6m0PeuJBf4V-7z4m_CydaVxCNASBZzCRJ89V7bdTCCcDi57_ohvf6hGj9dSrTOD0GKBwiCe0wq1Fi69A9wJicGkWJR-rPNoFyj0RnyXEoOL7I3C5EKG8ybRCeQ8n1CQ9ADsWZuJGl0U1X25_TAWH1fJWkln2Rban3rQlr-Onb6Anz4d9hUGUDzDLGD3n47UOY1qnl-5aafmMBDeyDqTU8xEKx1WLqD6kkmOAOoP1YpXYw1U_eSIix8pdKnMb3OctYLSsVOgisZF-E3llLi75aMoi7i_rYBUyedUQr10O365iXBlzbU1WSkrepm61OQYnlXls8THs3sHt4Di29G3QMV-IQH=w966-h504-no)<br>
-### What it is/ How to make
+![slime mold ver](img/sketch1.jpg)<br>
+### What it is
 1. **粘菌の移動速度:1cm/hを踏まえて、円周を24cmにしたドーナツ型培地に粘菌を放つ。**<br>According to the moving speed of slime mold: 1cm/h, make doughnut shaped agar whose circumference is 24cm.<br><br>
 1. **任意の地点にオートミールを配置し、粘菌を動かす。**<br>Put peaces of oatmeal at optional points, and make the slime mold move.<br><br>
 1. **粘菌の動きを背後のwebcamで捉え、円周上のどの地点まで到達したかをOpenCvで認識する。**<br>Set webcam behind the agar, and capture what proportion of the circle is the point that slime mold reaches with image recognition(openframeworks/openCv).<br><br>
@@ -33,8 +36,61 @@ So, using them, I will make **a capricious clock including living noises**.<br>
 ->気まぐれ時計の出来上がり!<br>
 ->Finish to make a capricious clock! 
 
-## Plan B; brine shrimp(こっちはやらないかも)
-![brine shrimp clock]( https://lh3.googleusercontent.com/9OsOkvd55EtgcfsHnjeuF1JkyKZJDXZgidgflznRupUP691GWxd5tf6mVkMZy4NBy-6gyCKgzbH-NnOZDUd6JriI09gQeyVrzNcfErs59W8nzTsCXcFp-keKuaBFu6zvhEheCQqkCt1-BWWse2KSTVBe6Bd-kOV43i862Iz0J6XZF8HVd4Z1Pb9h5ko50oXivoVlALoG6mcYa0bWttRzB24QJYJvYlpND7wOhMRtp7IHNR9kSLIKOIkUCHpaLMRWoOP-VkeLs3IWlBDnZ-hrVdVe513_5O9mxGa686W8BxPi7NSuAHY2_j4BWSU8ltqa6eEkPhvnBz02gAg4LG9WcP3OnL-m3I18s52Sl2da2-W9OpVhpBMVmFt9ELBhuaOF5PFRhJXP8i5FseQ6l-5HxSLvjAOdO28uC_IB8rjREYpmyJI3kTQhgzrU-6infaG911JiVfMeqXT3kqimaB94A7QlSQzcqdoO4HxMRyPb0XQYfEt9TLFxHqFmal25fK7P5HoBiK35lUOl8g6e6LBl-WBWE2_QP0Ml9wjJIPAqzyfanj32ZCNcWjxDqJCM_z4Ggw7LkulzMqyKXSRuxRLTJMzJs3VLAhqjZ2s4F6bkJm4H336p=w377-h403-no )
+![petri1](img/petri1.jpg) ![petri2](img/petri2.jpg)
+![capture2](img/capture2.jpg)
+
+**This capture is that slime mold reached at the place of 09:52:00 on doughnut petri-dish**
+
+-
+### Concrete How to Make
+
+#### 画像認識
+	
+1. 映像の取得(vidGrabber)
+2. pixelの色情報を取得
+3. (ドーナツ型の中だけという条件をつけるかも。)
+4. 粘菌の色域を選定
+5. 円の中心から放射Lineを引いて、そのLine上に粘菌色のpixelがあるかどうか判定
+6. そのlineの角度から時刻を表示
+
+#### ドーナツ型培地
+
+0. **縦長の培地で粘菌の走行速度を図る**。
+1. レーザーで、(**(150φ外径、100φ内径のドーナツ２つ目は気持ち大きめ)×2+仕切り+4本の柱**)3setをイラレで描いて、切る
+2. アクリサンデーで組み立てる／周囲をプラ板で覆う
+3. Agarを入れて冷やす
+4. (粘菌を放つ)
+
+##### ▶︎ドーナツシャーレ; ver.1
+内径100Φ、外径150Φ　、底面アクリル板／側面プラ板
+
+![petri1](img/petri1.jpg) ![petri2](img/petri2.jpg)
+ 	
+> 	ドーナツ型培地を綺麗に作る対策。ver2に向けて。
+> 	
+> 	* 瞬間接着剤を使う
+> 	* 底面と壁の間に凸凹をつけて噛み合わせる。（隙間なく！）
+> 	* 熱で湾曲させて反発を減らす。
+> 	* 円周のちょうど半分の長さで切っとく。
+
+##### Agar培地作り
+0. 寒天粉の説明文通りに作って冷やす。 
+1. 粘菌を放つ
+2. 
+
+
+#### OUTPUT
+
+* 7セグメントLEDで表示
+* 治具
+	* カメラと培地の総体位置を固定する
+	* シャーレスタンド
+	* iPhone用の三脚でいいか？
+
+
+-
+
+
 
 # Usage & Application
 (基本的にplanAについて書く)<br>
