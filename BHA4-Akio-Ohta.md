@@ -1,3 +1,21 @@
+
+- [Who am I?](#who-am-i)
+- [projects](#projects)
+	- [1. Folding test tube rack (homework)](#1-folding-test-tube-rack-homework)
+	- [2. the personal project](#2-the-personal-project)
+		- [Sakura Zensen (Cherry blossom front)](#sakura-zensen-cherry-blossom-front)
+		- [What I want to do](#what-i-want-to-do)
+		- [Issues I have to consider now](#issues-i-have-to-consider-now)
+	- [3. What I did as my personal project](#3-what-i-did-as-my-personal-project)
+		- [Purpose](#purpose)
+		- [Method](#method)
+		- [Experiments & Results](#experiments-results)
+			- [Why agar melted by ultrasonic wave?](#why-agar-melted-by-ultrasonic-wave)
+			- [Moss plants experiments](#moss-plants-experiments)
+		- [BTW](#btw)
+	- [Webcam Spectrophotometer](#webcam-spectrophotometer)
+
+
 # Who am I?
 
 - Software engineer working on an internet advertising company.
@@ -66,3 +84,54 @@ The area where spring does not come yet will be sterilized. I am planning to use
 <img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/issues.png?raw=true" width="700px">
 
 
+## 3. What I did as my personal project
+
+### Purpose
+
+- To control microorganisms cultivation area
+
+### Method
+
+- Some sterilization methods
+
+### Experiments & Results
+
+video: https://youtu.be/SKyFr61yzyg
+
+weapon|organism|cultivation|attack|results
+:--|:--|:--|:--|:--
+Ultrasonic wave|bacteria|5 days|3 days|agar melted
+Ultraviolet LED|bacteria|5 days|3 days|no change
+Ultrasonic wave|moss|-|5 days|no change
+
+#### Why agar melted by ultrasonic wave?
+
+- Agar got heated by vibration caused by ultrasonic waves.
+  - Heat-resistant medium is needed.
+  - Higher accuracy control of ultrasonic position.
+
+#### Moss plants experiments
+
+Attack by ultrasonic wave, but change.
+
+- day 1
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/moss_day1.jpg?raw=true" width="700px">
+
+- day 5
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/moss_day5.jpg?raw=true" width="700px">
+
+
+
+### BTW
+
+Cherry blossoms are starting to bloom... (04 Apr 2017)
+
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/sakura_starting_to_bloom.jpg?raw=true" width="700px">
+
+## Webcam Spectrophotometer
+
+I built BHA Webcam Spectrometer( https://github.com/BioHackAcademy/BHA_Webcam_Spectrophotometer ) and run web app with docker on AWS ec2.
+
+However, he has not have his turn yet in my project. ;)
+
+<img src="https://github.com/Drunkar/BHA4_personal_project/blob/images/webcamspectrometer.jpg?raw=true" width="700px">
