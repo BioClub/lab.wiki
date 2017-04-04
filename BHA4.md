@@ -14,20 +14,6 @@ Sundays 日曜日 14:00 - 18:00
 * 4/4 (Tue) Graudation show!
 * Exhibition of personal projects (From June onwards) Maybe at Maker Faire Tokyo 8/5 (Sat), 8/6 (Sun)? Details TBA
 
-### Checklist
-
-Participants | Design, make and share test tube rack (Week 1) | Present personal project ideas (Week 6) | Design, make and share device (At least one) | Document personal project on personal site | Present personal project (Week 10)
---- | --- | --- | --- | --- | ---
-Akio | [Folding test tube rack](https://github.com/Drunkar/folding_test_tube_rack) | [Slides](https://github.com/BioClub/lab/blob/master/BHA4/Mid-term%20Presentations/biohackacademy4_midterm_ohta_20170307.pdf)| 
-Alvin | | | | | 
-Hiroo | | | | |
-Kai | | | | |
-Natsumi | | | | |
-Sayaka | |[Video](https://github.com/BioClub/lab/blob/master/BHA4/Mid-term%20Presentations/SayakaShimadaMidPresentation.md) | | |
-Shin | | | | |
-Tomoka | | | | |
-Yudai | | | | | 
-
 ### Participant Information
 
 名前 | Name | GitHub Username | Documentation | Devices
@@ -58,3 +44,17 @@ Homework _until Feb. 6th 2017_
   * _Production Method_ 3D Print? Laser Cut? Hand-made?
   * _Materials_ Plastic? Metal? Paper? Origami Test Tube Rack?
   * Found objects? Can we re-use existing objects as Test Tube Rack?
+
+### Checklist
+
+Participants | Design, make and share test tube rack (Week 1) | Present personal project ideas (Week 6) | Design, make and share device (At least one) | Document personal project on personal site | Present personal project (Week 10)
+--- | --- | --- | --- | --- | ---
+Akio | [Folding test tube rack](https://github.com/Drunkar/folding_test_tube_rack) | [Slides](https://github.com/BioClub/lab/blob/master/BHA4/Mid-term%20Presentations/biohackacademy4_midterm_ohta_20170307.pdf)| 
+Alvin | | | | | 
+Hiroo | | | | |
+Kai | | | | |
+Natsumi | | | | |
+Sayaka | |[Video](https://github.com/BioClub/lab/blob/master/BHA4/Mid-term%20Presentations/SayakaShimadaMidPresentation.md) | | |
+Shin | | | | |
+Tomoka | | | | |
+Yudai | | | | | 
