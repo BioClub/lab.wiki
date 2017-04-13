@@ -1,6 +1,6 @@
 [The Heroes of CRISPR - Eric Lander](https://www.broadinstitute.org/files/news/pdfs/PIIS0092867415017055.pdf)
 
-[The new frontier of genome engineering with CRISPR-Cas9 - Doudna & Charpentier]
+[The new frontier of genome engineering with CRISPR-Cas9 Doudna & Charpentier]
 (http://science.sciencemag.org/content/346/6213/1258096.full)
 
 [CRISPR Timeline](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/crispr-timeline)
