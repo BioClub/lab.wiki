@@ -1,17 +1,14 @@
 [The Heroes of CRISPR - Eric Lander](https://www.broadinstitute.org/files/news/pdfs/PIIS0092867415017055.pdf)
 
-[The new frontier of genome engineering with CRISPR-Cas9 Doudna & Charpentier]
-(http://science.sciencemag.org/content/346/6213/1258096.full)
+[The new frontier of genome engineering with CRISPR-Cas9 - Doudna & Charpentier](http://science.sciencemag.org/content/346/6213/1258096.full)
 
 [CRISPR Timeline](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/crispr-timeline)
 
 [Q & A about CRISPR / Broad](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr)
 
-[Doudna Lab]
-(http://rna.berkeley.edu/crispr.html)
+[Doudna Lab](http://rna.berkeley.edu/crispr.html)
 
-[The quiet revolutionary: How the co-discovery of CRISPR explosively changed Emmanuelle Charpentier’s life]
-(http://www.nature.com/news/the-quiet-revolutionary-how-the-co-discovery-of-crispr-explosively-changed-emmanuelle-charpentier-s-life-1.19814)
+[The quiet revolutionary: How the co-discovery of CRISPR explosively changed Emmanuelle Charpentier’s life](http://www.nature.com/news/the-quiet-revolutionary-how-the-co-discovery-of-crispr-explosively-changed-emmanuelle-charpentier-s-life-1.19814)
 
 [A Conversation with CRISPR-Cas9 Inventors Charpentier and Doudna](http://blogs.plos.org/dnascience/2015/12/03/a-conversation-with-crispr-cas9-inventors-charpentier-and-doudna/)
 
