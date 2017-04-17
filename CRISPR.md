@@ -41,5 +41,5 @@ The list above was recommended at [クマムシ博士のむしブロ](http://hor
 * [DIY Bacterial Gene Engineering CRISPR Kit](http://www.the-odin.com/diy-crispr-kit/) - The ODIN
 * [Protocol for the CRISPR Kit](http://www.the-odin.com/crispr-bacterial-guide/) - The ODIN
 * [Make you own CRISPR-Kit](http://www.hackteria.org/wiki/Make_you_own_CRISPR-Kit) - Hackteria
-* [CRISPR/Cas9 guide RNA design software](https://www.deskgen.com/landing/) - DESKGEN
-* [The Beginner's Guide To CRISPR sgRNA Design With DESKGEN Cloud](https://www.deskgen.com/landing/resources/deskgen-cloud-crispr-sgrna-design-tool?utm_source=March2017_BeginnersGuideToCRISPRsgRNAdesignWithDESKGENcloud&utm_medium=Mixpanel&utm_campaign=WelcomeToDESKGEN) - DESKGEN
+* [CRISPR/Cas9 guide RNA design software](https://www.deskgen.com/landing/) - Desktop Genetics
+* [The Beginner's Guide To CRISPR sgRNA Design With DESKGEN Cloud](https://www.deskgen.com/landing/resources/deskgen-cloud-crispr-sgrna-design-tool?utm_source=March2017_BeginnersGuideToCRISPRsgRNAdesignWithDESKGENcloud&utm_medium=Mixpanel&utm_campaign=WelcomeToDESKGEN) - Desktop Genetics
