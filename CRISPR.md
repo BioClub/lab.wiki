@@ -31,6 +31,7 @@ The list above was recommended at [クマムシ博士のむしブロ](http://hor
 ## Meetings
 * [GeneEditSummit](https://ipscell.com/2015/12/top-takeaways-from-day-1-of-geneeditsummit/) - NAS and NAM, December 1-3, 2015 @Washington, D.C 
 * [CRISPR.kitchen](http://crisprkitchen.gandi.ws/) - KIT-ITAS, March 13-17, 2017, @Munich, Germany
+* [Genome Engineering 5.0](http://workshop.genome-engineering.org/index.html) - Broad Institute, May 7-9, 2017, @Cambridge, Massachusetts [Sign up for live-stream](http://alumic.mit.edu/s/1314/03-alumni/wide.aspx?sid=1314&pgid=37161&gid=13&cid=57738&ecid=57738&post_id=0)
 
 ## DIY CRISPR
 * [DIY Bacterial Gene Engineering CRISPR Kit](http://www.the-odin.com/diy-crispr-kit/) - The ODIN
