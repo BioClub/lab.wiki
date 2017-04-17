@@ -3,6 +3,7 @@
 * [Q & A about CRISPR](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr) - Broad Institute
 * [Cheese & CRISPR](http://www.hackteria.org/wiki/Cheese_%26_CRISPR_Japanese_Zine) - Hackteria (日本語訳付き)
 * [CRISPR-Cas9 基本の「き」](http://www.cosmobio.co.jp/product/detail/crispr-cas9-introduction-apb.asp?entry_id=15520) - コスモ・バイオ
+* [特集：CRISPR-Cas9 とは](http://www.cosmobio.co.jp/product/detail/crispr-cas.asp?entry_id=14354) - コスモ・バイオ
 
 ## History
 * [The Heroes of CRISPR](https://www.broadinstitute.org/files/news/pdfs/PIIS0092867415017055.pdf)- Eric Lander
@@ -12,9 +13,17 @@
 * [The new frontier of genome engineering with CRISPR-Cas9 - Doudna & Charpentier](http://science.sciencemag.org/content/346/6213/1258096.full) - Science, November 28, 2014
 * [A Conversation with CRISPR-Cas9 Inventors Charpentier and Doudna](http://blogs.plos.org/dnascience/2015/12/03/a-conversation-with-crispr-cas9-inventors-charpentier-and-doudna/) - PLOS, December 3, 2015
 * [The quiet revolutionary: How the co-discovery of CRISPR explosively changed Emmanuelle Charpentier’s life](http://www.nature.com/news/the-quiet-revolutionary-how-the-co-discovery-of-crispr-explosively-changed-emmanuelle-charpentier-s-life-1.19814) - Nature, April 27, 2016
+* [CRISPR gene-editing tested in a person for the first time](http://www.nature.com/news/crispr-gene-editing-tested-in-a-person-for-the-first-time-1.20988) - Nature, November 15, 2016
 * [Gene editing opens doors to seedless fruit with no need for bees]() - New Scientist, April 11, 2017
 * [Scientists unveil CRISPR-based diagnostic platform](https://www.broadinstitute.org/news/scientists-unveil-crispr-based-diagnostic-platform) - Broad Institute, April 13, 2017
 
+## Books
+* [ゲノム編集の衝撃 「神の領域」に迫るテクノロジー](https://www.amazon.co.jp/NHK/dp/414081702X/ref=as_li_ss_tl?_encoding=UTF8&qid=&sr=&linkCode=sl1&tag=horau16-22&linkId=0214bfa1b3026ddc6f7473c241a0d63e) - NHK「ゲノム編集」取材班
+* [ヒトの遺伝子改変はどこまで許されるのか ゲノム編集の光と影](https://www.amazon.co.jp/%E3%83%92%E3%83%88%E3%81%AE%E9%81%BA%E4%BC%9D%E5%AD%90%E6%94%B9%E5%A4%89%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E8%A8%B1%E3%81%95%E3%82%8C%E3%82%8B%E3%81%AE%E3%81%8B-%E3%82%B2%E3%83%8E%E3%83%A0%E7%B7%A8%E9%9B%86%E3%81%AE%E5%85%89%E3%81%A8%E5%BD%B1-%E3%82%A4%E3%83%BC%E3%82%B9%E3%83%88%E6%96%B0%E6%9B%B8Q-%E7%9F%B3%E4%BA%95%E5%93%B2%E4%B9%9F/dp/4781680259/ref=as_li_ss_tl?ie=UTF8&qid=1486609629&sr=8-1&keywords=%E9%81%BA%E4%BC%9D%E5%AD%90%E6%94%B9%E5%A4%89&linkCode=sl1&tag=horau16-22&linkId=8e16bbbaa1570ca8ba4f464df98b9eb4) - 石井哲也
+* [実験医学 2014年7月号 Vol.32 No.11 ゲノム編集法の新常識! CRISPR/Casが生命科学を加速する](https://www.amazon.co.jp/gp/product/4758101299/ref=as_li_ss_tl?ie=UTF8&camp=247&creative=7399&creativeASIN=4758101299&linkCode=as2&tag=horau16-22) 
+* [今すぐ始めるゲノム編集〜TALEN&CRISPR/Cas9の必須知識と実験プロトコール](https://www.amazon.co.jp/gp/product/4758101906/ref=as_li_ss_tl?ie=UTF8&camp=247&creative=7399&creativeASIN=4758101906&linkCode=as2&tag=horau16-22)
+* [遺伝子医療革命 ゲノム科学がわたしたちを変える](https://www.amazon.co.jp/gp/product/4140814551/ref=as_li_ss_tl?ie=UTF8&camp=247&creative=7399&creativeASIN=4140814551&linkCode=as2&tag=horau16-22) - フランシス・Ｓ・コリンズ  
+The list above was recommended at [クマムシ博士のむしブロ](http://horikawad.hatenadiary.com/entry/2015/10/05/123910)
 ## Research
 * [Collections of CRISPR Papers](https://paperpile.com/shared/1GWioX)
 * [Doudna Lab](http://rna.berkeley.edu/crispr.html)
