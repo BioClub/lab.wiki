@@ -38,3 +38,4 @@ The list above was recommended at [クマムシ博士のむしブロ](http://hor
 * [DIY Bacterial Gene Engineering CRISPR Kit](http://www.the-odin.com/diy-crispr-kit/) - The ODIN
 * [Protocol for the CRISPR Kit](http://www.the-odin.com/crispr-bacterial-guide/) - The ODIN
 * [Make you own CRISPR-Kit](http://www.hackteria.org/wiki/Make_you_own_CRISPR-Kit) - Hackteria
+* [CRISPR/Cas9 guide RNA design software](https://www.deskgen.com/landing/) - DESKGEN
