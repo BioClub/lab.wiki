@@ -14,7 +14,8 @@
 * [A Conversation with CRISPR-Cas9 Inventors Charpentier and Doudna](http://blogs.plos.org/dnascience/2015/12/03/a-conversation-with-crispr-cas9-inventors-charpentier-and-doudna/) - PLOS, December 3, 2015
 * [The quiet revolutionary: How the co-discovery of CRISPR explosively changed Emmanuelle Charpentier’s life](http://www.nature.com/news/the-quiet-revolutionary-how-the-co-discovery-of-crispr-explosively-changed-emmanuelle-charpentier-s-life-1.19814) - Nature, April 27, 2016
 * [CRISPR gene-editing tested in a person for the first time](http://www.nature.com/news/crispr-gene-editing-tested-in-a-person-for-the-first-time-1.20988) - Nature, November 15, 2016
-* [Gene editing opens doors to seedless fruit with no need for bees]() - New Scientist, April 11, 2017
+* [A Biohacker’s Plan to Upgrade Dalmatians Ends Up in the Doghouse](https://www.technologyreview.com/s/603530/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/) - MIT Technology Review, February 1, 2017
+* [Gene editing opens doors to seedless fruit with no need for bees](https://www.newscientist.com/article/2127640-gene-editing-opens-doors-to-seedless-fruit-with-no-need-for-bees/) - New Scientist, April 11, 2017
 * [Scientists unveil CRISPR-based diagnostic platform](https://www.broadinstitute.org/news/scientists-unveil-crispr-based-diagnostic-platform) - Broad Institute, April 13, 2017
 
 ## Books
