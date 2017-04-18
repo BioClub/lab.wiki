@@ -21,6 +21,7 @@
 * [The Genesis Engine 神の鋏、CRISPR-Cas9 遺伝子編集・科学とビジネスの倫理の迷宮](http://wired.jp/special/2017/genesis-engine/) - WIRED, February 13, 2017
 * [Gene editing opens doors to seedless fruit with no need for bees](https://www.newscientist.com/article/2127640-gene-editing-opens-doors-to-seedless-fruit-with-no-need-for-bees/) - New Scientist, April 11, 2017
 * [Scientists unveil CRISPR-based diagnostic platform](https://www.broadinstitute.org/news/scientists-unveil-crispr-based-diagnostic-platform) - Broad Institute, April 13, 2017
+* [Edible CRISPR Could Replace Antibiotics](https://www.technologyreview.com/s/604126/edible-crispr-could-replace-antibiotics/) - MIT Technology Review,  April 17, 2017
 
 ## Books
 * [ゲノム編集の衝撃 「神の領域」に迫るテクノロジー](https://www.amazon.co.jp/NHK/dp/414081702X/ref=as_li_ss_tl?_encoding=UTF8&qid=&sr=&linkCode=sl1&tag=horau16-22&linkId=0214bfa1b3026ddc6f7473c241a0d63e) - NHK「ゲノム編集」取材班
