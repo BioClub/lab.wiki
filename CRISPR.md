@@ -1,7 +1,8 @@
 ## Basic Information
 * 【Video】 [Genome Editing with CRISPR-Cas9](https://www.youtube.com/watch?v=2pp17E4E-O8)
-* [Q & A about CRISPR](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr) - Broad Institute
 * [Cheese & CRISPR](http://www.hackteria.org/wiki/Cheese_%26_CRISPR_Japanese_Zine) - Hackteria (日本語訳付き)
+* [Q & A about CRISPR](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr) - Broad Institute
+* [CRISPR 101 eBook: Your Guide to Understanding CRISPR](http://powered.synthego.com/crispr-101) - Synthego
 * [CRISPR-Cas9 基本の「き」](http://www.cosmobio.co.jp/product/detail/crispr-cas9-introduction-apb.asp?entry_id=15520) - コスモ・バイオ
 * [特集：CRISPR-Cas9 とは](http://www.cosmobio.co.jp/product/detail/crispr-cas.asp?entry_id=14354) - コスモ・バイオ
 
