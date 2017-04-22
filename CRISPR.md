@@ -34,14 +34,25 @@ The list above was recommended at [クマムシ博士のむしブロ](http://hor
 * [Collections of CRISPR Papers](https://paperpile.com/shared/1GWioX)
 * [Doudna Lab](http://rna.berkeley.edu/crispr.html)
 
-## Meetings
-* [GeneEditSummit](https://ipscell.com/2015/12/top-takeaways-from-day-1-of-geneeditsummit/) - NAS and NAM, December 1-3, 2015 @Washington, D.C 
-* [CRISPR.kitchen](http://crisprkitchen.gandi.ws/) - KIT-ITAS, March 13-17, 2017, @Munich, Germany
-* [Genome Engineering 5.0](http://workshop.genome-engineering.org/index.html) - Broad Institute, May 7-9, 2017, @Cambridge, Massachusetts [Sign up for live-stream](http://alumic.mit.edu/s/1314/03-alumni/wide.aspx?sid=1314&pgid=37161&gid=13&cid=57738&ecid=57738&post_id=0)
+## Meetings / Workshops
+Date | Event | Organiser | Location
+---| --- | --- | ---
+December 1-3, 2015 | [GeneEditSummit](https://ipscell.com/2015/12/top-takeaways-from-day-1-of-geneeditsummit/) | NAS and NAM | Washington, D.C
+March 13-17, 2017 | [CRISPR.kitchen](http://crisprkitchen.gandi.ws/) | KIT-ITAS | Munich, Germany
+January 24, 2017 | [CRISPR Workshop: Beyond the Hype](https://www.eventbrite.com/e/crispr-workshop-beyond-the-hype-tickets-30960372307#) (Click VIEW DETAILS) | Genspace | Brooklyn, New York
+February 10, 2017 | [Cheese and CRISPR](http://www.hackteria.org/workshops/cheese-and-crispr-tokyo/) | Hackteria and BioClub | Shibuya, Tokyo
+March 6, 7, 8 and 15, 2017 | [Genome Editing with CRISPR-Cas9](https://www.eventbrite.com/e/genome-editing-with-crispr-cas9-tickets-30959558874#) (Click VIEW DETAILS) [Video](https://www.youtube.com/watch?v=nbidsIXpqPU)| Genspace | Brooklyn, New York
+April 18, 2017 | [遺伝子編集技術 'CrisprCas9' 技術編 (1/2)](https://www.facebook.com/events/172361446620073/) | BioClub | Shibuya, Tokyo
+April 25, 2017 | [遺伝子編集技術 'CrisprCas9' 倫理編 (2/2)](https://www.facebook.com/events/1358411204197774/) | BioClub | Shibuya, Tokyo
+May 6, 13, 20 and 27, 2017 | [Genome Editing with CRISPR-Cas9](https://www.eventbrite.com/e/genome-editing-with-crispr-cas9-tickets-33053798802) | Genspace | Brooklyn, New York
+May 7-9, 2017 | [Genome Engineering 5.0](http://workshop.genome-engineering.org/index.html) *[Sign up for live-stream](http://alumic.mit.edu/s/1314/03-alumni/wide.aspx?sid=1314&pgid=37161&gid=13&cid=57738&ecid=57738&post_id=0) | Broad Institute | Cambridge, Massachusetts
+
 
 ## DIY CRISPR
 * [DIY Bacterial Gene Engineering CRISPR Kit](http://www.the-odin.com/diy-crispr-kit/) - The ODIN
-* [Protocol for the CRISPR Kit](http://www.the-odin.com/crispr-bacterial-guide/) - The ODIN
+  * [Protocol for the CRISPR Kit](http://www.the-odin.com/crispr-bacterial-guide/) - The ODIN
+  * [CRISPR Cas9による大腸菌のゲノム編集キットで実験する方法](https://florafaunafab.wordpress.com/2017/04/21/diy-crispr/) - Flora, Fauna and Fab
+
 * [Make you own CRISPR-Kit](http://www.hackteria.org/wiki/Make_you_own_CRISPR-Kit) - Hackteria
 * [CRISPR/Cas9 guide RNA design software](https://www.deskgen.com/landing/) - Desktop Genetics
-* [The Beginner's Guide To CRISPR sgRNA Design With DESKGEN Cloud](https://www.deskgen.com/landing/resources/deskgen-cloud-crispr-sgrna-design-tool?utm_source=March2017_BeginnersGuideToCRISPRsgRNAdesignWithDESKGENcloud&utm_medium=Mixpanel&utm_campaign=WelcomeToDESKGEN) - Desktop Genetics
+  * [The Beginner's Guide To CRISPR sgRNA Design With DESKGEN Cloud](https://www.deskgen.com/landing/resources/deskgen-cloud-crispr-sgrna-design-tool?utm_source=March2017_BeginnersGuideToCRISPRsgRNAdesignWithDESKGENcloud&utm_medium=Mixpanel&utm_campaign=WelcomeToDESKGEN) - Desktop Genetics
