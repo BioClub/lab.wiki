@@ -2,14 +2,18 @@
 * 【Video】 [Genome Editing with CRISPR-Cas9](https://www.youtube.com/watch?v=2pp17E4E-O8)
 * [Cheese & CRISPR](http://www.hackteria.org/wiki/Cheese_%26_CRISPR_Japanese_Zine) - Hackteria (日本語訳付き)
 * [Q & A about CRISPR](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr) - Broad Institute
+* [Genome Engineering Guide](https://www.addgene.org/genome-engineering/) - Addgene
 * [CRISPR 101 eBook: Your Guide to Understanding CRISPR](http://powered.synthego.com/crispr-101) - Synthego
 * [CRISPR-Cas9 基本の「き」](http://www.cosmobio.co.jp/product/detail/crispr-cas9-introduction-apb.asp?entry_id=15520) - コスモ・バイオ
 * [特集：CRISPR-Cas9 とは](http://www.cosmobio.co.jp/product/detail/crispr-cas.asp?entry_id=14354) - コスモ・バイオ
 
 ## History
-
 * [The Heroes of CRISPR](https://www.broadinstitute.org/files/news/pdfs/PIIS0092867415017055.pdf)- Eric Lander
 * [CRISPR Timeline](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/crispr-timeline) - Broad Institute
+
+## Research
+* [Collections of CRISPR Papers](https://paperpile.com/shared/1GWioX)
+* [Doudna Lab](http://rna.berkeley.edu/crispr.html)
 
 ## Articles
 * [The new frontier of genome engineering with CRISPR-Cas9 - Doudna & Charpentier](http://science.sciencemag.org/content/346/6213/1258096.full) - Science, November 28, 2014
@@ -30,9 +34,7 @@
 * [今すぐ始めるゲノム編集〜TALEN&CRISPR/Cas9の必須知識と実験プロトコール](https://www.amazon.co.jp/gp/product/4758101906/ref=as_li_ss_tl?ie=UTF8&camp=247&creative=7399&creativeASIN=4758101906&linkCode=as2&tag=horau16-22)
 * [遺伝子医療革命 ゲノム科学がわたしたちを変える](https://www.amazon.co.jp/gp/product/4140814551/ref=as_li_ss_tl?ie=UTF8&camp=247&creative=7399&creativeASIN=4140814551&linkCode=as2&tag=horau16-22) - フランシス・Ｓ・コリンズ  
 The list above was recommended at [クマムシ博士のむしブロ](http://horikawad.hatenadiary.com/entry/2015/10/05/123910)
-## Research
-* [Collections of CRISPR Papers](https://paperpile.com/shared/1GWioX)
-* [Doudna Lab](http://rna.berkeley.edu/crispr.html)
+
 
 ## Meetings / Workshops
 Date | Event | Organiser | Location
