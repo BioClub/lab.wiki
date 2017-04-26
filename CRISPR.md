@@ -21,16 +21,16 @@
 ## Articles
 * [The new frontier of genome engineering with CRISPR-Cas9 - Doudna & Charpentier](http://science.sciencemag.org/content/346/6213/1258096.full) - Science, November 28, 2014
 * [The Genesis Engine](https://www.wired.com/2015/07/crispr-dna-editing-2/) - WIRED, August 2015
-  * [The Genesis Engine 神の鋏、CRISPR-Cas9 遺伝子編集・科学とビジネスの倫理の迷宮](http://wired.jp/special/2017/genesis-engine/) - WIRED, February 13, 2017
+  * [The Genesis Engine 神の鋏、CRISPR-Cas9 遺伝子編集・科学とビジネスの倫理の迷宮](http://wired.jp/special/2017/genesis-engine/)
 * [A Conversation with CRISPR-Cas9 Inventors Charpentier and Doudna](http://blogs.plos.org/dnascience/2015/12/03/a-conversation-with-crispr-cas9-inventors-charpentier-and-doudna/) - PLOS, December 3, 2015
 * [The quiet revolutionary: How the co-discovery of CRISPR explosively changed Emmanuelle Charpentier’s life](http://www.nature.com/news/the-quiet-revolutionary-how-the-co-discovery-of-crispr-explosively-changed-emmanuelle-charpentier-s-life-1.19814) - Nature, April 27, 2016
 * [CRISPR gene-editing tested in a person for the first time](http://www.nature.com/news/crispr-gene-editing-tested-in-a-person-for-the-first-time-1.20988) - Nature, November 15, 2016
 * [A Biohacker’s Plan to Upgrade Dalmatians Ends Up in the Doghouse](https://www.technologyreview.com/s/603530/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/) - MIT Technology Review, February 1, 2017
-  * [ダルメシアンの遺伝子を修正し、遺伝病を治すのは悪なのか？](https://www.technologyreview.jp/s/23799/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/) - MIT Technology Review, February 2, 2017
+  * [ダルメシアンの遺伝子を修正し、遺伝病を治すのは悪なのか？](https://www.technologyreview.jp/s/23799/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/)
 * [Gene editing opens doors to seedless fruit with no need for bees](https://www.newscientist.com/article/2127640-gene-editing-opens-doors-to-seedless-fruit-with-no-need-for-bees/) - New Scientist, April 11, 2017
 * [Scientists unveil CRISPR-based diagnostic platform](https://www.broadinstitute.org/news/scientists-unveil-crispr-based-diagnostic-platform) - Broad Institute, April 13, 2017
 * [Edible CRISPR Could Replace Antibiotics](https://www.technologyreview.com/s/604126/edible-crispr-could-replace-antibiotics/) - MIT Technology Review,  April 17, 2017
-  * [CRISPRは、多剤耐性菌に対抗する抗生物質代わりになるか？](https://www.technologyreview.jp/s/32408/lexus-visionary-conference-event-report-2) - MIT Technology Review,  April 18, 2017
+  * [CRISPRは、多剤耐性菌に対抗する抗生物質代わりになるか？](https://www.technologyreview.jp/s/32408/lexus-visionary-conference-event-report-2)
 
 ## Ethical, Legal and Societal Implications
 * [The societal opportunities and challenges of genome editing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4634740/)
@@ -54,15 +54,16 @@ The list above was recommended at [クマムシ博士のむしブロ](http://hor
 ## Meetings / Workshops
 Date | Event | Organiser | Location
 ---| --- | --- | ---
-December 1-3, 2015 | [GeneEditSummit](https://ipscell.com/2015/12/top-takeaways-from-day-1-of-geneeditsummit/) | NAS and NAM | Washington, D.C
+December 1-3, 2015 |  [International Summit on Human Gene Editing](http://nationalacademies.org/gene-editing/Gene-Edit-Summit/)<br>* [Top takeaways from day 1 of #GeneEditSummit](https://ipscell.com/2015/12/top-takeaways-from-day-1-of-geneeditsummit/) <br>* [International Summit on Human Gene Editing: missing voices, divergent views … What is the role of the artist?](https://nicolatriscott.org/2015/12/09/international-summit-on-human-gene-editing/) | NAS and NAM | Washington, D.C
 March 13-17, 2017 | [CRISPR.kitchen](http://crisprkitchen.gandi.ws/) | KIT-ITAS | Munich, Germany
 January 24, 2017 | [CRISPR Workshop: Beyond the Hype](https://www.eventbrite.com/e/crispr-workshop-beyond-the-hype-tickets-30960372307#) (Click VIEW DETAILS) | Genspace | Brooklyn, New York
 February 10, 2017 | [Cheese and CRISPR](http://www.hackteria.org/workshops/cheese-and-crispr-tokyo/) | Hackteria and BioClub | Shibuya, Tokyo
+2/23～2/24, 3/23~3/24, 4/6～4/7, 5/31～6/1, 6/22～6/23, 2017| [今日から始めるゲノム編集(CRISPR/Cas9) ハンズオントレーニング](https://www.thermofisher.com/jp/ja/home/technical-resources/trainings/crispr.html) | サーモフィッシャーサイエンティフィック | Minato, Tokyo
 March 6, 7, 8 and 15, 2017 | [Genome Editing with CRISPR-Cas9](https://www.eventbrite.com/e/genome-editing-with-crispr-cas9-tickets-30959558874#) (Click VIEW DETAILS) [Video](https://www.youtube.com/watch?v=nbidsIXpqPU)| Genspace | Brooklyn, New York
 April 18, 2017 | [遺伝子編集技術 'CrisprCas9' 技術編 (1/2)](https://www.facebook.com/events/172361446620073/) | BioClub | Shibuya, Tokyo
 April 25, 2017 | [遺伝子編集技術 'CrisprCas9' 倫理編 (2/2)](https://www.facebook.com/events/1358411204197774/) | BioClub | Shibuya, Tokyo
 May 6, 13, 20 and 27, 2017 | [Genome Editing with CRISPR-Cas9](https://www.eventbrite.com/e/genome-editing-with-crispr-cas9-tickets-33053798802) | Genspace | Brooklyn, New York
-May 7-9, 2017 | [Genome Engineering 5.0](http://workshop.genome-engineering.org/index.html) *[Sign up for live-stream](http://alumic.mit.edu/s/1314/03-alumni/wide.aspx?sid=1314&pgid=37161&gid=13&cid=57738&ecid=57738&post_id=0) | Broad Institute | Cambridge, Massachusetts
+May 7-9, 2017 | [Genome Engineering 5.0](http://workshop.genome-engineering.org/index.html)<br>*[Sign up for live-stream](http://alumic.mit.edu/s/1314/03-alumni/wide.aspx?sid=1314&pgid=37161&gid=13&cid=57738&ecid=57738&post_id=0) | Broad Institute | Cambridge, Massachusetts
 
 
 ## DIY CRISPR
