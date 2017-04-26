@@ -1,5 +1,7 @@
 ## Basic Information
 * 【Video】 [Genome Editing with CRISPR-Cas9](https://www.youtube.com/watch?v=2pp17E4E-O8)
+* 【Video】 [Genetic Engineering Will Change Everything Forever – CRISPR](https://www.youtube.com/watch?v=jAhjPd4uNFY)
+  * [日本語解説](http://gigazine.net/news/20160812-genetic-engineering-change-everything/)
 * [Cheese & CRISPR](http://www.hackteria.org/wiki/Cheese_%26_CRISPR_Japanese_Zine) - Hackteria (日本語訳付き)
 * [Q & A about CRISPR](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr) - Broad Institute
 * [Genome Engineering Guide](https://www.addgene.org/genome-engineering/) - Addgene
@@ -21,14 +23,26 @@
 ## Articles
 * [The new frontier of genome engineering with CRISPR-Cas9 - Doudna & Charpentier](http://science.sciencemag.org/content/346/6213/1258096.full) - Science, November 28, 2014
 * [The Genesis Engine](https://www.wired.com/2015/07/crispr-dna-editing-2/) - WIRED, August 2015
+  * [The Genesis Engine 神の鋏、CRISPR-Cas9 遺伝子編集・科学とビジネスの倫理の迷宮](http://wired.jp/special/2017/genesis-engine/) - WIRED, February 13, 2017
 * [A Conversation with CRISPR-Cas9 Inventors Charpentier and Doudna](http://blogs.plos.org/dnascience/2015/12/03/a-conversation-with-crispr-cas9-inventors-charpentier-and-doudna/) - PLOS, December 3, 2015
 * [The quiet revolutionary: How the co-discovery of CRISPR explosively changed Emmanuelle Charpentier’s life](http://www.nature.com/news/the-quiet-revolutionary-how-the-co-discovery-of-crispr-explosively-changed-emmanuelle-charpentier-s-life-1.19814) - Nature, April 27, 2016
 * [CRISPR gene-editing tested in a person for the first time](http://www.nature.com/news/crispr-gene-editing-tested-in-a-person-for-the-first-time-1.20988) - Nature, November 15, 2016
 * [A Biohacker’s Plan to Upgrade Dalmatians Ends Up in the Doghouse](https://www.technologyreview.com/s/603530/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/) - MIT Technology Review, February 1, 2017
-* [The Genesis Engine 神の鋏、CRISPR-Cas9 遺伝子編集・科学とビジネスの倫理の迷宮](http://wired.jp/special/2017/genesis-engine/) - WIRED, February 13, 2017
+  * [ダルメシアンの遺伝子を修正し、遺伝病を治すのは悪なのか？](https://www.technologyreview.jp/s/23799/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/) - MIT Technology Review, February 2, 2017
 * [Gene editing opens doors to seedless fruit with no need for bees](https://www.newscientist.com/article/2127640-gene-editing-opens-doors-to-seedless-fruit-with-no-need-for-bees/) - New Scientist, April 11, 2017
 * [Scientists unveil CRISPR-based diagnostic platform](https://www.broadinstitute.org/news/scientists-unveil-crispr-based-diagnostic-platform) - Broad Institute, April 13, 2017
 * [Edible CRISPR Could Replace Antibiotics](https://www.technologyreview.com/s/604126/edible-crispr-could-replace-antibiotics/) - MIT Technology Review,  April 17, 2017
+  * [CRISPRは、多剤耐性菌に対抗する抗生物質代わりになるか？](https://www.technologyreview.jp/s/32408/lexus-visionary-conference-event-report-2) - MIT Technology Review,  April 18, 2017
+
+## Ethical, Legal and Societal Implications
+* [The societal opportunities and challenges of genome editing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4634740/)
+* [CRISPR germline engineering - the community speaks](https://paperpile.com/shared/HLf0ev)
+* [A Perspective on the State of Genome Editing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4786931/)
+* [Genome editing: the end of the beginning](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699356/)
+* [Ethical Issues in Genome Editing using Crispr/Cas9 System](https://paperpile.com/shared/iubVgo)
+* [Genome editing: an ethical review](http://nuffieldbioethics.org/project/genome-editing/ethical-review-published-september-2016) - Nuffield Council on Bioethics, September 2016
+
+
 
 ## Books
 * [ゲノム編集の衝撃 「神の領域」に迫るテクノロジー](https://www.amazon.co.jp/NHK/dp/414081702X/ref=as_li_ss_tl?_encoding=UTF8&qid=&sr=&linkCode=sl1&tag=horau16-22&linkId=0214bfa1b3026ddc6f7473c241a0d63e) - NHK「ゲノム編集」取材班
