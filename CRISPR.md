@@ -1,7 +1,5 @@
 ## Basic Information
 * 【Video】 [Genome Editing with CRISPR-Cas9](https://www.youtube.com/watch?v=2pp17E4E-O8)
-* 【Video】 [Genetic Engineering Will Change Everything Forever – CRISPR](https://www.youtube.com/watch?v=jAhjPd4uNFY)
-  * [日本語解説](http://gigazine.net/news/20160812-genetic-engineering-change-everything/)
 * [Cheese & CRISPR](http://www.hackteria.org/wiki/Cheese_%26_CRISPR_Japanese_Zine) - Hackteria (日本語訳付き)
 * [Q & A about CRISPR](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr) - Broad Institute
 * [Genome Engineering Guide](https://www.addgene.org/genome-engineering/) - Addgene
