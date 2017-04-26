@@ -17,20 +17,21 @@
 ## Research
 * [Collections of CRISPR Papers](https://paperpile.com/shared/1GWioX)
 * [Doudna Lab](http://rna.berkeley.edu/crispr.html)
+* [徳島大学 生物資源産業学部 生物育種生産学分野](http://www.plantbio.bb.tokushima-u.ac.jp/research)（植物のゲノム編集）
 
 ## Articles
-* [The new frontier of genome engineering with CRISPR-Cas9 - Doudna & Charpentier](http://science.sciencemag.org/content/346/6213/1258096.full) - Science, November 28, 2014
-* [The Genesis Engine](https://www.wired.com/2015/07/crispr-dna-editing-2/) - WIRED, August 2015
-  * [The Genesis Engine 神の鋏、CRISPR-Cas9 遺伝子編集・科学とビジネスの倫理の迷宮](http://wired.jp/special/2017/genesis-engine/)
-* [A Conversation with CRISPR-Cas9 Inventors Charpentier and Doudna](http://blogs.plos.org/dnascience/2015/12/03/a-conversation-with-crispr-cas9-inventors-charpentier-and-doudna/) - PLOS, December 3, 2015
-* [The quiet revolutionary: How the co-discovery of CRISPR explosively changed Emmanuelle Charpentier’s life](http://www.nature.com/news/the-quiet-revolutionary-how-the-co-discovery-of-crispr-explosively-changed-emmanuelle-charpentier-s-life-1.19814) - Nature, April 27, 2016
-* [CRISPR gene-editing tested in a person for the first time](http://www.nature.com/news/crispr-gene-editing-tested-in-a-person-for-the-first-time-1.20988) - Nature, November 15, 2016
-* [A Biohacker’s Plan to Upgrade Dalmatians Ends Up in the Doghouse](https://www.technologyreview.com/s/603530/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/) - MIT Technology Review, February 1, 2017
-  * [ダルメシアンの遺伝子を修正し、遺伝病を治すのは悪なのか？](https://www.technologyreview.jp/s/23799/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/)
-* [Gene editing opens doors to seedless fruit with no need for bees](https://www.newscientist.com/article/2127640-gene-editing-opens-doors-to-seedless-fruit-with-no-need-for-bees/) - New Scientist, April 11, 2017
-* [Scientists unveil CRISPR-based diagnostic platform](https://www.broadinstitute.org/news/scientists-unveil-crispr-based-diagnostic-platform) - Broad Institute, April 13, 2017
-* [Edible CRISPR Could Replace Antibiotics](https://www.technologyreview.com/s/604126/edible-crispr-could-replace-antibiotics/) - MIT Technology Review,  April 17, 2017
-  * [CRISPRは、多剤耐性菌に対抗する抗生物質代わりになるか？](https://www.technologyreview.jp/s/32408/lexus-visionary-conference-event-report-2)
+Date | English | Japanese
+---| --- | ---
+November 28, 2014 | [The new frontier of genome engineering with CRISPR-Cas9 - Doudna & Charpentier](http://science.sciencemag.org/content/346/6213/1258096.full) - Science | 
+August 2015 | [The Genesis Engine](https://www.wired.com/2015/07/crispr-dna-editing-2/) - WIRED | [The Genesis Engine 神の鋏、CRISPR-Cas9 遺伝子編集・科学とビジネスの倫理の迷宮](http://wired.jp/special/2017/genesis-engine/)
+December 3, 2015 | [A Conversation with CRISPR-Cas9 Inventors Charpentier and Doudna](http://blogs.plos.org/dnascience/2015/12/03/a-conversation-with-crispr-cas9-inventors-charpentier-and-doudna/) - PLOS | 
+April 27, 2016 | [The quiet revolutionary: How the co-discovery of CRISPR explosively changed Emmanuelle Charpentier’s life](http://www.nature.com/news/the-quiet-revolutionary-how-the-co-discovery-of-crispr-explosively-changed-emmanuelle-charpentier-s-life-1.19814) - Nature | 
+November 15, 2016 | [CRISPR gene-editing tested in a person for the first time](http://www.nature.com/news/crispr-gene-editing-tested-in-a-person-for-the-first-time-1.20988) - Nature | [世界初となるゲノム編集技術「CRISPR-Cas9システム」を用いた遺伝子治療が実施される](http://horikawad.hatenadiary.com/entry/2016/11/17/010627) - クマムシ博士のむしブロ
+February 1, 2017 | [A Biohacker’s Plan to Upgrade Dalmatians Ends Up in the Doghouse](https://www.technologyreview.com/s/603530/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/) - MIT Technology Review | [ダルメシアンの遺伝子を修正し、遺伝病を治すのは悪なのか？](https://www.technologyreview.jp/s/23799/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/) - MIT Technology Review
+February 15, 2017 | [Patent Office Hands Win in CRISPR Battle to Broad Institute](https://www.technologyreview.com/s/603662/patent-office-hands-win-in-crispr-battle-to-broad-institute/) - MIT Technology Review | [強力な遺伝子編集手法「クリスパー（CRISPR）」の特許論争で裁定](https://www.technologyreview.jp/s/28251/patent-office-hands-win-in-crispr-battle-to-broad-institute/) - MIT Technology Review
+April 11, 2017 | [Gene editing opens doors to seedless fruit with no need for bees](https://www.newscientist.com/article/2127640-gene-editing-opens-doors-to-seedless-fruit-with-no-need-for-bees/) - New Scientist | [トマトで高効率ゲノム編集技術を確立 〜受粉しなくても果実を形成する単為結果性を付与する〜](http://www.tokushima-u.ac.jp/docs/2017041300035/files/290413.pdf) - 徳島大学, 筑波大学
+April 13, 2017 | [Scientists unveil CRISPR-based diagnostic platform (SHERLOCK)](https://www.broadinstitute.org/news/scientists-unveil-crispr-based-diagnostic-platform) - Broad Institute | [CRISPRを利用してウイルス感染と細菌感染を迅速に検出](https://www.eurekalert.org/pub_releases_ml/2017-04/aaft-q041017.php) - EurekAlert!
+April 17, 2017 | [Edible CRISPR Could Replace Antibiotics](https://www.technologyreview.com/s/604126/edible-crispr-could-replace-antibiotics/) - MIT Technology Review,   | [CRISPRは、多剤耐性菌に対抗する抗生物質代わりになるか？](https://www.technologyreview.jp/s/32408/lexus-visionary-conference-event-report-2) - MIT Technology Review
 
 ## Ethical, Legal and Societal Implications
 * [The societal opportunities and challenges of genome editing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4634740/)
