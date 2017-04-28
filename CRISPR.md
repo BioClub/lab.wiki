@@ -41,6 +41,7 @@ April 17, 2017 | [Edible CRISPR Could Replace Antibiotics](https://www.technolog
 * [Genome editing: the end of the beginning](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699356/)
 * [Ethical Issues in Genome Editing using Crispr/Cas9 System](https://paperpile.com/shared/iubVgo)
 * [Genome editing: an ethical review](http://nuffieldbioethics.org/project/genome-editing/ethical-review-published-september-2016) - Nuffield Council on Bioethics, September 2016
+* [受精卵のゲノム編集は国主導でルールを](http://www.nikkei.com/article/DGXKZO15801920X20C17A4EA1000/) - 日本経済新聞, April 27, 2017
 
 
 
