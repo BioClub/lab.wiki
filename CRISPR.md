@@ -42,8 +42,9 @@ April 17, 2017 | [Edible CRISPR Could Replace Antibiotics](https://www.technolog
 * [Ethical Issues in Genome Editing using Crispr/Cas9 System](https://paperpile.com/shared/iubVgo)
 * [Genome editing: an ethical review](http://nuffieldbioethics.org/project/genome-editing/ethical-review-published-september-2016) - Nuffield Council on Bioethics, September 2016
 * [受精卵のゲノム編集は国主導でルールを](http://www.nikkei.com/article/DGXKZO15801920X20C17A4EA1000/) - 日本経済新聞, April 27, 2017
-
-
+* [ゲノム編集 ヒト受精卵に使う研究認めるか考えるシンポジウム](http://www3.nhk.or.jp/news/html/20170430/k10010967111000.html) - NHK, April 30, 2017
+* [医学・医療領域におけるゲノム編集技術のあり方検討委員会](http://www.scj.go.jp/ja/member/iinkai/genome/genome.html) - 日本学術会議
+* [生命倫理専門調査会](http://www8.cao.go.jp/cstp/tyousakai/life/lmain.html) - 内閣府
 
 ## Books
 * [ゲノム編集の衝撃 「神の領域」に迫るテクノロジー](https://www.amazon.co.jp/NHK/dp/414081702X/ref=as_li_ss_tl?_encoding=UTF8&qid=&sr=&linkCode=sl1&tag=horau16-22&linkId=0214bfa1b3026ddc6f7473c241a0d63e) - NHK「ゲノム編集」取材班
@@ -65,6 +66,7 @@ February 10, 2017 | [Cheese and CRISPR](http://www.hackteria.org/workshops/chees
 March 6, 7, 8 and 15, 2017 | [Genome Editing with CRISPR-Cas9](https://www.eventbrite.com/e/genome-editing-with-crispr-cas9-tickets-30959558874#) (Click VIEW DETAILS) [Video](https://www.youtube.com/watch?v=nbidsIXpqPU)| Genspace | Brooklyn, New York
 April 18, 2017 | [遺伝子編集技術 'CrisprCas9' 技術編 (1/2)](https://www.facebook.com/events/172361446620073/) | BioClub | Shibuya, Tokyo
 April 25, 2017 | [遺伝子編集技術 'CrisprCas9' 倫理編 (2/2)](https://www.facebook.com/events/1358411204197774/) | BioClub | Shibuya, Tokyo
+April 30, 2017 | [公開シンポジウム「ヒト受精卵や配偶子のゲノム編集を考える」](http://www.scj.go.jp/ja/event/pdf2/243-s-2-1.pdf) | 日本学術会議 | Roppongi, Tokyo
 May 6, 13, 20 and 27, 2017 | [Genome Editing with CRISPR-Cas9](https://www.eventbrite.com/e/genome-editing-with-crispr-cas9-tickets-33053798802) | Genspace | Brooklyn, New York
 May 7-9, 2017 | [Genome Engineering 5.0](http://workshop.genome-engineering.org/index.html)<br>*[Sign up for live-stream](http://alumic.mit.edu/s/1314/03-alumni/wide.aspx?sid=1314&pgid=37161&gid=13&cid=57738&ecid=57738&post_id=0) | Broad Institute | Cambridge, Massachusetts
 
