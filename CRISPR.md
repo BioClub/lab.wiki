@@ -62,7 +62,7 @@ December 1-3, 2015 |  [International Summit on Human Gene Editing](http://nation
 March 13-17, 2017 | [CRISPR.kitchen](http://crisprkitchen.gandi.ws/) | KIT-ITAS | Munich, Germany
 January 24, 2017 | [CRISPR Workshop: Beyond the Hype](https://www.eventbrite.com/e/crispr-workshop-beyond-the-hype-tickets-30960372307#) (Click VIEW DETAILS) | Genspace | Brooklyn, New York
 February 10, 2017 | [Cheese and CRISPR](http://www.hackteria.org/workshops/cheese-and-crispr-tokyo/) | Hackteria and BioClub | Shibuya, Tokyo
-2/23～2/24, 3/23~3/24, 4/6～4/7, 5/31～6/1, 6/22～6/23, 2017| [今日から始めるゲノム編集(CRISPR/Cas9) ハンズオントレーニング](https://www.thermofisher.com/jp/ja/home/technical-resources/trainings/crispr.html) | サーモフィッシャーサイエンティフィック | Minato, Tokyo
+2/23～2/24, 3/23~3/24, 4/6～4/7, 5/31～6/1, 6/22～6/23, 2017| [今日から始めるゲノム編集(CRISPR/Cas9) ハンズオントレーニング](https://www.thermofisher.com/jp/ja/home/technical-resources/trainings/crispr.html) | サーモフィッシャーサイエンティフィック | Tamachi, Tokyo
 March 6, 7, 8 and 15, 2017 | [Genome Editing with CRISPR-Cas9](https://www.eventbrite.com/e/genome-editing-with-crispr-cas9-tickets-30959558874#) (Click VIEW DETAILS) [Video](https://www.youtube.com/watch?v=nbidsIXpqPU)| Genspace | Brooklyn, New York
 April 18, 2017 | [遺伝子編集技術 'CrisprCas9' 技術編 (1/2)](https://www.facebook.com/events/172361446620073/) | BioClub | Shibuya, Tokyo
 April 25, 2017 | [遺伝子編集技術 'CrisprCas9' 倫理編 (2/2)](https://www.facebook.com/events/1358411204197774/) | BioClub | Shibuya, Tokyo
