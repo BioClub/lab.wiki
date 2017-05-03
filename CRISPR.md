@@ -41,6 +41,7 @@ April 17, 2017 | [Edible CRISPR Could Replace Antibiotics](https://www.technolog
 * [Genome editing: the end of the beginning](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699356/)
 * [Ethical Issues in Genome Editing using Crispr/Cas9 System](https://paperpile.com/shared/iubVgo)
 * [Genome editing: an ethical review](http://nuffieldbioethics.org/project/genome-editing/ethical-review-published-september-2016) - Nuffield Council on Bioethics, September 2016
+* [ゲノム編集技術の⽣命倫理に関する国際的な議論の動向](http://www.scj.go.jp/ja/member/iinkai/genome/pdf23/siryo1-5.pdf) - 医学・医療領域におけるゲノム編集技術のあり⽅検討委員会, July 8, 2016
 * [受精卵のゲノム編集は国主導でルールを](http://www.nikkei.com/article/DGXKZO15801920X20C17A4EA1000/) - 日本経済新聞, April 27, 2017
 * [ゲノム編集 ヒト受精卵に使う研究認めるか考えるシンポジウム](http://www3.nhk.or.jp/news/html/20170430/k10010967111000.html) - NHK, April 30, 2017
 * [医学・医療領域におけるゲノム編集技術のあり方検討委員会](http://www.scj.go.jp/ja/member/iinkai/genome/genome.html) - 日本学術会議
@@ -58,15 +59,15 @@ The list above was recommended at [クマムシ博士のむしブロ](http://hor
 ## Meetings / Workshops
 Date | Event | Organiser | Location
 ---| --- | --- | ---
-December 1-3, 2015 |  [International Summit on Human Gene Editing](http://nationalacademies.org/gene-editing/Gene-Edit-Summit/)<br>* [Top takeaways from day 1 of #GeneEditSummit](https://ipscell.com/2015/12/top-takeaways-from-day-1-of-geneeditsummit/) <br>* [International Summit on Human Gene Editing: missing voices, divergent views … What is the role of the artist?](https://nicolatriscott.org/2015/12/09/international-summit-on-human-gene-editing/) | NAS and NAM | Washington, D.C
+December 1-3, 2015 |  **[International Summit on Human Gene Editing](http://nationalacademies.org/gene-editing/Gene-Edit-Summit/)**<br>* [Top takeaways from day 1 of #GeneEditSummit](https://ipscell.com/2015/12/top-takeaways-from-day-1-of-geneeditsummit/) <br>* [International Summit on Human Gene Editing: missing voices, divergent views … What is the role of the artist?](https://nicolatriscott.org/2015/12/09/international-summit-on-human-gene-editing/)<br>* [ゲノム編集国際サミットの声明は研究者寄りの内容](http://science-anomaly.hatenablog.com/entry/International_Summit_on_Human_Gene_Editing)<br> * [International Summit on Human Gene Editing 報告](http://www.scj.go.jp/ja/member/iinkai/genome/pdf23/siryo1-4.pdf) | NAS and NAM | Washington, D.C
 March 13-17, 2017 | [CRISPR.kitchen](http://crisprkitchen.gandi.ws/) | KIT-ITAS | Munich, Germany
 January 24, 2017 | [CRISPR Workshop: Beyond the Hype](https://www.eventbrite.com/e/crispr-workshop-beyond-the-hype-tickets-30960372307#) (Click VIEW DETAILS) | Genspace | Brooklyn, New York
-February 10, 2017 | [Cheese and CRISPR](http://www.hackteria.org/workshops/cheese-and-crispr-tokyo/) | Hackteria and BioClub | Shibuya, Tokyo
+February 10, 2017 | [Cheese and CRISPR](http://www.hackteria.org/workshops/cheese-and-crispr-tokyo/) (日本語訳付き) | Hackteria and BioClub | Shibuya, Tokyo
 2/23～2/24, 3/23~3/24, 4/6～4/7, 5/31～6/1, 6/22～6/23, 2017| [今日から始めるゲノム編集(CRISPR/Cas9) ハンズオントレーニング](https://www.thermofisher.com/jp/ja/home/technical-resources/trainings/crispr.html) | サーモフィッシャーサイエンティフィック | Tamachi, Tokyo
 March 6, 7, 8 and 15, 2017 | [Genome Editing with CRISPR-Cas9](https://www.eventbrite.com/e/genome-editing-with-crispr-cas9-tickets-30959558874#) (Click VIEW DETAILS) [Video](https://www.youtube.com/watch?v=nbidsIXpqPU)| Genspace | Brooklyn, New York
 April 18, 2017 | [遺伝子編集技術 'CrisprCas9' 技術編 (1/2)](https://www.facebook.com/events/172361446620073/) | BioClub | Shibuya, Tokyo
 April 25, 2017 | [遺伝子編集技術 'CrisprCas9' 倫理編 (2/2)](https://www.facebook.com/events/1358411204197774/) | BioClub | Shibuya, Tokyo
-April 30, 2017 | [公開シンポジウム「ヒト受精卵や配偶子のゲノム編集を考える」](http://www.scj.go.jp/ja/event/pdf2/243-s-2-1.pdf) | 日本学術会議 | Roppongi, Tokyo
+April 30, 2017 | [公開シンポジウム「ヒト受精卵や配偶子のゲノム編集を考える」](http://www.scj.go.jp/ja/event/pdf2/243-s-2-1.pdf) | 医学・医療領域におけるゲノム編集技術のあり方検討委員会 日本学術会議 | Roppongi, Tokyo
 May 6, 13, 20 and 27, 2017 | [Genome Editing with CRISPR-Cas9](https://www.eventbrite.com/e/genome-editing-with-crispr-cas9-tickets-33053798802) | Genspace | Brooklyn, New York
 May 7-9, 2017 | [Genome Engineering 5.0](http://workshop.genome-engineering.org/index.html)<br>*[Sign up for live-stream](http://alumic.mit.edu/s/1314/03-alumni/wide.aspx?sid=1314&pgid=37161&gid=13&cid=57738&ecid=57738&post_id=0) | Broad Institute | Cambridge, Massachusetts
 
