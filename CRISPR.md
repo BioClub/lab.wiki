@@ -29,10 +29,12 @@ December 3, 2015 | [A Conversation with CRISPR-Cas9 Inventors Charpentier and Do
 April 27, 2016 | [The quiet revolutionary: How the co-discovery of CRISPR explosively changed Emmanuelle Charpentier’s life](http://www.nature.com/news/the-quiet-revolutionary-how-the-co-discovery-of-crispr-explosively-changed-emmanuelle-charpentier-s-life-1.19814) - Nature | 
 November 15, 2016 | [CRISPR gene-editing tested in a person for the first time](http://www.nature.com/news/crispr-gene-editing-tested-in-a-person-for-the-first-time-1.20988) - Nature | [世界初となるゲノム編集技術「CRISPR-Cas9システム」を用いた遺伝子治療が実施される](http://horikawad.hatenadiary.com/entry/2016/11/17/010627) - クマムシ博士のむしブロ
 February 1, 2017 | [A Biohacker’s Plan to Upgrade Dalmatians Ends Up in the Doghouse](https://www.technologyreview.com/s/603530/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/) - MIT Technology Review<br>* [Regulations against curing genetic diseases in animals.](http://opensciencesummit.org/blog/) | [ダルメシアンの遺伝子を修正し、遺伝病を治すのは悪なのか？](https://www.technologyreview.jp/s/23799/a-biohackers-plan-to-upgrade-dalmatians-ends-up-in-the-doghouse/) - MIT Technology Review
+February 14, 2017 | [U.S. Panel Endorses Designer Babies to Avoid Serious Disease](https://www.technologyreview.com/s/603633/us-panel-endorses-designer-babies-to-avoid-serious-disease/) - MIT Technology Review | [米国、CRISPRによる生殖細胞の遺伝子編集を限定解禁へ](https://www.technologyreview.jp/s/28047/u-s-panel-endorses-designer-babies-to-avoid-serious-disease/) - MIT Technology Review
 February 15, 2017 | [Patent Office Hands Win in CRISPR Battle to Broad Institute](https://www.technologyreview.com/s/603662/patent-office-hands-win-in-crispr-battle-to-broad-institute/) - MIT Technology Review | [強力な遺伝子編集手法「クリスパー（CRISPR）」の特許論争で裁定](https://www.technologyreview.jp/s/28251/patent-office-hands-win-in-crispr-battle-to-broad-institute/) - MIT Technology Review
 April 11, 2017 | [Gene editing opens doors to seedless fruit with no need for bees](https://www.newscientist.com/article/2127640-gene-editing-opens-doors-to-seedless-fruit-with-no-need-for-bees/) - New Scientist | [トマトで高効率ゲノム編集技術を確立 〜受粉しなくても果実を形成する単為結果性を付与する〜](http://www.tokushima-u.ac.jp/docs/2017041300035/files/290413.pdf) - 徳島大学, 筑波大学
 April 13, 2017 | [Scientists unveil CRISPR-based diagnostic platform (SHERLOCK)](https://www.broadinstitute.org/news/scientists-unveil-crispr-based-diagnostic-platform) - Broad Institute | [CRISPRを利用してウイルス感染と細菌感染を迅速に検出](https://www.eurekalert.org/pub_releases_ml/2017-04/aaft-q041017.php) - EurekAlert!
 April 17, 2017 | [Edible CRISPR Could Replace Antibiotics](https://www.technologyreview.com/s/604126/edible-crispr-could-replace-antibiotics/) - MIT Technology Review,   | [CRISPRは、多剤耐性菌に対抗する抗生物質代わりになるか？](https://www.technologyreview.jp/s/32408/lexus-visionary-conference-event-report-2) - MIT Technology Review
+May 2, 2017 | [CRISPR Eliminates HIV in Live Animals](http://www.genengnews.com/gen-news-highlights/crispr-eliminates-hiv-in-live-animals/81254287) - GEN News | 
 
 ## Ethical, Legal and Societal Implications
 * [The societal opportunities and challenges of genome editing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4634740/)
@@ -42,6 +44,7 @@ April 17, 2017 | [Edible CRISPR Could Replace Antibiotics](https://www.technolog
 * [Ethical Issues in Genome Editing using Crispr/Cas9 System](https://paperpile.com/shared/iubVgo)
 * [Genome editing: an ethical review](http://nuffieldbioethics.org/project/genome-editing/ethical-review-published-september-2016) - Nuffield Council on Bioethics, September 2016
 * [ゲノム編集技術の⽣命倫理に関する国際的な議論の動向](http://www.scj.go.jp/ja/member/iinkai/genome/pdf23/siryo1-5.pdf) - 医学・医療領域におけるゲノム編集技術のあり⽅検討委員会, July 8, 2016
+* [受精卵のゲノム編集禁止へ　厚労省で指針見直し](http://www.asahi.com/articles/ASK4D6VMKK4DUBQU00T.html) - 朝日新聞, April 12, 2017
 * [受精卵のゲノム編集は国主導でルールを](http://www.nikkei.com/article/DGXKZO15801920X20C17A4EA1000/) - 日本経済新聞, April 27, 2017
 * [ゲノム編集 ヒト受精卵に使う研究認めるか考えるシンポジウム](http://www3.nhk.or.jp/news/html/20170430/k10010967111000.html) - NHK, April 30, 2017
 * [医学・医療領域におけるゲノム編集技術のあり方検討委員会](http://www.scj.go.jp/ja/member/iinkai/genome/genome.html) - 日本学術会議
