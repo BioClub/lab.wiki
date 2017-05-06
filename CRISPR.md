@@ -34,7 +34,7 @@ February 15, 2017 | [Patent Office Hands Win in CRISPR Battle to Broad Institute
 April 11, 2017 | [Gene editing opens doors to seedless fruit with no need for bees](https://www.newscientist.com/article/2127640-gene-editing-opens-doors-to-seedless-fruit-with-no-need-for-bees/) - New Scientist | [トマトで高効率ゲノム編集技術を確立 〜受粉しなくても果実を形成する単為結果性を付与する〜](http://www.tokushima-u.ac.jp/docs/2017041300035/files/290413.pdf) - 徳島大学, 筑波大学
 April 13, 2017 | [Scientists unveil CRISPR-based diagnostic platform (SHERLOCK)](https://www.broadinstitute.org/news/scientists-unveil-crispr-based-diagnostic-platform) - Broad Institute | [CRISPRを利用してウイルス感染と細菌感染を迅速に検出](https://www.eurekalert.org/pub_releases_ml/2017-04/aaft-q041017.php) - EurekAlert!
 April 17, 2017 | [Edible CRISPR Could Replace Antibiotics](https://www.technologyreview.com/s/604126/edible-crispr-could-replace-antibiotics/) - MIT Technology Review,   | [CRISPRは、多剤耐性菌に対抗する抗生物質代わりになるか？](https://www.technologyreview.jp/s/32408/lexus-visionary-conference-event-report-2) - MIT Technology Review
-May 2, 2017 | [CRISPR Eliminates HIV in Live Animals](http://www.genengnews.com/gen-news-highlights/crispr-eliminates-hiv-in-live-animals/81254287) - GEN News | 
+May 2, 2017 | [CRISPR Eliminates HIV in Live Animals](http://www.genengnews.com/gen-news-highlights/crispr-eliminates-hiv-in-live-animals/81254287) - GEN News | [CRISPR-Cas9ゲノム編集でマウスのHIVウィルス除去に成功](http://jp.techcrunch.com/2017/05/04/20170503scientists-have-eliminated-hiv-in-mice-using-crispr/) - TechCrunch Japan
 
 ## Ethical, Legal and Societal Implications
 * [The societal opportunities and challenges of genome editing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4634740/)
