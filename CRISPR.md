@@ -4,6 +4,7 @@
 * [Q & A about CRISPR](https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr) - Broad Institute
 * [Genome Engineering Guide](https://www.addgene.org/genome-engineering/) - Addgene
 * [CRISPR 101 eBook: Your Guide to Understanding CRISPR](http://powered.synthego.com/crispr-101) - Synthego
+* [【特集】ゲノム編集技術研究最前線！](https://academist-cf.com/journal/?page_id=3466) - Academist Journal
 * [マンガで学ぶゲノム編集](https://www.thermofisher.com/content/dam/LifeTech/Documents/PDFs/jp/Campaign/ge-comics-mz-8-201504.pdf) - Thermo Fisher Scientific
 * [CRISPR/Cas
 ～その発見からゲノム編集技術への応用まで～](https://www.sbj.or.jp/wp-content/uploads/file/sbj/9406/9406_yomoyama.pdf) - 生物工学会誌
