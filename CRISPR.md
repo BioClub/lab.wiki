@@ -48,6 +48,7 @@ May 2, 2017 | [CRISPR Eliminates HIV in Live Animals](http://www.genengnews.com/
 * [受精卵のゲノム編集禁止へ　厚労省で指針見直し](http://www.asahi.com/articles/ASK4D6VMKK4DUBQU00T.html) - 朝日新聞, April 12, 2017
 * [受精卵のゲノム編集は国主導でルールを](http://www.nikkei.com/article/DGXKZO15801920X20C17A4EA1000/) - 日本経済新聞, April 27, 2017
 * [ゲノム編集 ヒト受精卵に使う研究認めるか考えるシンポジウム](http://www3.nhk.or.jp/news/html/20170430/k10010967111000.html) - NHK, April 30, 2017
+* [命を操る技術にどう向き合う―― 「ゲノム編集」の現在地](https://news.yahoo.co.jp/feature/603) - Yahoo!ニュース, May 12, 2017
 * [医学・医療領域におけるゲノム編集技術のあり方検討委員会](http://www.scj.go.jp/ja/member/iinkai/genome/genome.html) - 日本学術会議
 * [生命倫理専門調査会](http://www8.cao.go.jp/cstp/tyousakai/life/lmain.html) - 内閣府
 
