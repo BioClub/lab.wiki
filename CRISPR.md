@@ -82,6 +82,8 @@ May 7-9, 2017 | [Genome Engineering 5.0](http://workshop.genome-engineering.org/
   * [Protocol for the CRISPR Kit](http://www.the-odin.com/crispr-bacterial-guide/) - The ODIN
   * [CRISPR Cas9による大腸菌のゲノム編集キットで実験する方法](https://florafaunafab.wordpress.com/2017/04/21/diy-crispr/) - Flora, Fauna and Fab
   * The experiment is based on this paper<br>Jiang W, Bikard D, Cox D, Zhang F, Marraffini LA. [CRISPR-assisted editing of bacterial genomes.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3748948/) Nature biotechnology. 2013;31(3):233-239.
+  * [DIYbio investigation comittee on the-Odin DIY-CRISPR kit](http://crisprkitchen.gandi.ws/events-2017/the-odin-investigation) - CRISPR.kitchen
+  * [Rapid risk assessment: Risk related to the use of ‘do-it-yourself' CRISPR-associated gene engineering kit contaminated with pathogenic bacteria](http://ecdc.europa.eu/en/publications/_layouts/forms/Publication_DispForm.aspx?List=4f55ad51-4aed-4d32-b960-af70113dbb90&ID=1692) - European Centre for Disease Prevention and Control
 
 * [Make you own CRISPR-Kit](http://www.hackteria.org/wiki/Make_you_own_CRISPR-Kit) - Hackteria
 * [CRISPR/Cas9 guide RNA design software](https://www.deskgen.com/landing/) - Desktop Genetics
