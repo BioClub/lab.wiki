@@ -84,7 +84,9 @@ May 7-9, 2017 | [Genome Engineering 5.0](http://workshop.genome-engineering.org/
   * The experiment is based on this paper<br>Jiang W, Bikard D, Cox D, Zhang F, Marraffini LA. [CRISPR-assisted editing of bacterial genomes.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3748948/) Nature biotechnology. 2013;31(3):233-239.
   * [DIYbio investigation comittee on the-Odin DIY-CRISPR kit](http://crisprkitchen.gandi.ws/events-2017/the-odin-investigation) - CRISPR.kitchen
   * [Rapid risk assessment: Risk related to the use of ‘do-it-yourself' CRISPR-associated gene engineering kit contaminated with pathogenic bacteria](http://ecdc.europa.eu/en/publications/_layouts/forms/Publication_DispForm.aspx?List=4f55ad51-4aed-4d32-b960-af70113dbb90&ID=1692) - European Centre for Disease Prevention and Control
-
 * [Make you own CRISPR-Kit](http://www.hackteria.org/wiki/Make_you_own_CRISPR-Kit) - Hackteria
+
+### Design tools
 * [CRISPR/Cas9 guide RNA design software](https://www.deskgen.com/landing/) - Desktop Genetics
   * [The Beginner's Guide To CRISPR sgRNA Design With DESKGEN Cloud](https://www.deskgen.com/landing/resources/deskgen-cloud-crispr-sgrna-design-tool?utm_source=March2017_BeginnersGuideToCRISPRsgRNAdesignWithDESKGENcloud&utm_medium=Mixpanel&utm_campaign=WelcomeToDESKGEN) - Desktop Genetics
+* [CRISPR Knockout Guide Designer](https://design.synthego.com/?utm_campaign=Design+Tool&utm_medium=email&_hsenc=p2ANqtz-8lpUspQs_-9qGt0EBPZ-4_WjQir1ZWq2dBlZpRcyegWqryTv56fIlyLQ1KcGRPTuy1wAZAjry76dxjWsiXG3pdzXflkA&_hsmi=52058396&utm_content=52058396&utm_source=hs_email&hsCtaTracking=b1d3a970-e745-4fb5-b0f3-8ea2328de45c%7C89475913-c720-4969-987e-7dd52d0cc195#/) - Synthego
