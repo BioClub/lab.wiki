@@ -9,15 +9,12 @@
 [Online Courses](Online Courses)
 
 ### Links
-* [BioClub Public](https://www.facebook.com/groups/1161818240542104/)
-* [BioClub Facebook Page](https://www.facebook.com/bioclubshibuya/)
 * [BioClub Website](http://bioclub.org)
-
-### Current Projects
-* [BioHack Academy 4](https://biohackacademy.github.io/bha4/classes/)
-
+* [BioClub Public - Facebook Group](https://www.facebook.com/groups/1161818240542104/)
+* [BioClub - Facebook Page](https://www.facebook.com/bioclubshibuya/)
 
 ### Past Projects
 
 #### 2016
+* [BioHack Academy 4](https://biohackacademy.github.io/bha4/classes/)
 * [BioHack Academy 3](http://biohackacademy.github.io/bha3/)
