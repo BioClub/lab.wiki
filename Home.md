@@ -15,6 +15,5 @@
 
 ### Past Projects
 
-#### 2016
 * [BioHack Academy 4](https://biohackacademy.github.io/bha4/classes/)
 * [BioHack Academy 3](http://biohackacademy.github.io/bha3/)
