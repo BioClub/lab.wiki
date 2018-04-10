@@ -22,6 +22,10 @@ Georg Tremmel, Sota Kaneko, Teruya Enomoto, Yuki Tanaka, and Yumi Nishihara
 * Scan user manuals for equipment (Autoclave) -> How to share to members? 
 * Add links to Purchase and Missing list above
 * Write list of inventory (reagents/equipment) based on [photos](https://www.flickr.com/photos/130922490@N08/albums/72157665618132307) -> Where to post list?
+* Write wish list  
+  -> Suggestions
+  - [BHA Cultivation Media](http://biohackacademy.github.io/bha4/cultivation-media/)
+  - [BHA Reagents for weekly practicals](http://biohackacademy.github.io/bha5/classes/)
 
 ## [Photos](https://www.flickr.com/photos/130922490@N08/albums/72157665618132307)
 
