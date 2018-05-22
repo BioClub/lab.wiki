@@ -1,5 +1,5 @@
-
 ### Where to get bio-things in Japan
+
 Online retailers
 
 | Name         | Description           |
