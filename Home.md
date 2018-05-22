@@ -2,7 +2,7 @@
 
 [Lab Equipment](Lab Equipment)
 
-[Reagents](Reagents)
+[Sources for Reagents and Parts](Sources-for-Reagents-and-Parts)
 
 [Training](Training)
 
@@ -20,4 +20,3 @@
 
 * [BioHack Academy 4](https://biohackacademy.github.io/bha4/classes/)
 * [BioHack Academy 3](http://biohackacademy.github.io/bha3/)
-
