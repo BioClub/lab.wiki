@@ -1,8 +1,10 @@
 [BioClub Wiki / BHA4 ](https://github.com/BioClub/lab/wiki/bha4)
 
-[Lab Equipment](Lab Equipment)
+[Lab Equipment](Lab-Equipment)
 
 [Sources for Reagents and Parts](Sources-for-Reagents-and-Parts)
+
+[Purchase OrderList](Purchase-Order-List)
 
 [Training](Training)
 
