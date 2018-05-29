@@ -9,3 +9,4 @@ Distilled Water| General Lab Reagent |[Monotaro](https://www.monotaro.com/g/0130
 Baking Soda | For Cleaning | [Monotaro](https://www.monotaro.com/p/1878/1385/) | | 1590 | Pending
 Citric Acid | For Cleaning | [Monotaro](https://www.monotaro.com/p/8987/1494/) | | 399 | Pending
 2M Extension Cord | General Stuff | [Monotaro](https://www.monotaro.com/p/5599/0496/) | | 1490 | Pending
+Garbage Bin | General Stuff | [Monotaro](https://www.monotaro.com/p/3960/3453/) | | 1929 | Pending
